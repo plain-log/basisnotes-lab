@@ -1,1 +1,76 @@
-aW1wb3J0IHsgZXNjYXBlSHRtbCwgZ2V0U2l0ZUNvbmZpZywgc2l0ZVVybCB9IGZyb20gIi4vZGF0YS1sb2FkZXIuanMiOwoKZnVuY3Rpb24gYWN0aXZlU2VjdGlvbigpIHsKICBjb25zdCBwYXRoID0gd2luZG93LmxvY2F0aW9uLnBhdGhuYW1lOwogIGlmIChwYXRoLmluY2x1ZGVzKCIvc3RyYXRlZ2llcy8iKSkgcmV0dXJuICJzdHJhdGVnaWVzIjsKICBpZiAocGF0aC5pbmNsdWRlcygiL2RhdGFzZXRzLyIpIHx8IHBhdGguZW5kc1dpdGgoIi9kYXRhc2V0cy5odG1sIikpIHJldHVybiAiZGF0YXNldHMiOwogIGlmIChwYXRoLmluY2x1ZGVzKCIvYXVkaXRzLyIpKSByZXR1cm4gImF1ZGl0cyI7CiAgaWYgKHBhdGguaW5jbHVkZXMoIi9icmllZnMvIikpIHJldHVybiAiYnJpZWZzIjsKICBpZiAod2luZG93LmxvY2F0aW9uLmhhc2ggPT09ICIjbWV0aG9kb2xvZ3kiKSByZXR1cm4gIm1ldGhvZG9sb2d5IjsKICByZXR1cm4gImhvbWUiOwp9CgpmdW5jdGlvbiBicmFuZE1hcmt1cChjb25maWcpIHsKICByZXR1cm4gYDxhIGNsYXNzPSJicmFuZCIgaHJlZj0iJHtzaXRlVXJsKCJpbmRleC5odG1sIil9IiBhcmlhLWxhYmVsPSIke2VzY2FwZUh0bWwoY29uZmlnLmJyYW5kLndvcmRtYXJrKX0gaG9tZSI+CiAgICA8aW1nIGNsYXNzPSJicmFuZC1tYXJrIiBzcmM9IiR7c2l0ZVVybCgiYXNzZXRzL2ljb25zL2Zhdmljb24uc3ZnIil9IiBhbHQ9IiIgd2lkdGg9IjI3IiBoZWlnaHQ9IjI3Ij4KICAgIDxzcGFuPiR7ZXNjYXBlSHRtbChjb25maWcuYnJhbmQud29yZG1hcmspfTwvc3Bhbj4KICA8L2E+YDsKfQoKZnVuY3Rpb24gcmVuZGVySGVhZGVyKGNvbmZpZykgewogIGNvbnN0IGhlYWRlciA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCJzaXRlLWhlYWRlciIpOwogIGlmICghaGVhZGVyKSByZXR1cm47CiAgY29uc3QgY3VycmVudCA9IGFjdGl2ZVNlY3Rpb24oKTsKICBjb25zdCBsaW5rcyA9IGNvbmZpZy5uYXZpZ2F0aW9uLm1hcCgoaXRlbSkgPT4gYDxhIGNsYXNzPSJuYXYtbGluayR7aXRlbS5hY3RpdmUgPT09IGN1cnJlbnQgPyAiIGlzLWFjdGl2ZSIgOiAiIn0iIGhyZWY9IiR7c2l0ZVVybChpdGVtLnBhdGgpfSIke2l0ZW0uYWN0aXZlID09PSBjdXJyZW50ID8gJyBhcmlhLWN1cnJlbnQ9InBhZ2UiJyA6ICIifT4ke2VzY2FwZUh0bWwoaXRlbS5sYWJlbCl9PC9hPmApLmpvaW4oIiIpOwogIGNvbnN0IGF1dGggPSBjb25maWcuZmVhdHVyZXMuYXV0aF91aSA/IGA8ZGl2IGNsYXNzPSJhdXRoLXNsb3QiPjxidXR0b24gY2xhc3M9ImF1dGgtbGluayIgdHlwZT0iYnV0dG9uIj5Mb2cgaW48L2J1dHRvbj48YnV0dG9uIGNsYXNzPSJidXR0b24gYnV0dG9uLXByaW1hcnkgYnV0dG9uLXNtYWxsIiB0eXBlPSJidXR0b24iPlNpZ24gdXA8L2J1dHRvbj48L2Rpdj5gIDogIiI7CiAgaGVhZGVyLmNsYXNzTmFtZSA9ICJzaXRlLWhlYWRlciI7CiAgaGVhZGVyLmlubmVySFRNTCA9IGA8ZGl2IGNsYXNzPSJjb250YWluZXIgaGVhZGVyLWlubmVyIj4KICAgICR7YnJhbmRNYXJrdXAoY29uZmlnKX0KICAgIDxuYXYgaWQ9InByaW1hcnktbmF2IiBjbGFzcz0icHJpbWFyeS1uYXYiIGFyaWEtbGFiZWw9IlByaW1hcnkgbmF2aWdhdGlvbiI+JHtsaW5rc308L25hdj4KICAgICR7YXV0aH0KICAgIDxidXR0b24gY2xhc3M9Im1lbnUtdG9nZ2xlIiB0eXBlPSJidXR0b24iIGFyaWEtY29udHJvbHM9InByaW1hcnktbmF2IiBhcmlhLWV4cGFuZGVkPSJmYWxzZSIgYXJpYS1sYWJlbD0iT3BlbiBuYXZpZ2F0aW9uIj4KICAgICAgPHN2ZyB3aWR0aD0iMTgiIGhlaWdodD0iMTgiIHZpZXdCb3g9IjAgMCAxOCAxOCIgZmlsbD0ibm9uZSIgYXJpYS1oaWRkZW49InRydWUiPjxwYXRoIGQ9Ik0yIDRoMTRNMiA5aDE0TTIgMTRoMTQiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjEuNCIvPjwvc3ZnPgogICAgPC9idXR0b24+CiAgPC9kaXY+YDsKICBjb25zdCB0b2dnbGUgPSBoZWFkZXIucXVlcnlTZWxlY3RvcigiLm1lbnUtdG9nZ2xlIik7CiAgY29uc3QgbmF2ID0gaGVhZGVyLnF1ZXJ5U2VsZWN0b3IoIi5wcmltYXJ5LW5hdiIpOwogIHRvZ2dsZT8uYWRkRXZlbnRMaXN0ZW5lcigiY2xpY2siLCAoKSA9PiB7CiAgICBjb25zdCBvcGVuID0gbmF2LmNsYXNzTGlzdC50b2dnbGUoImlzLW9wZW4iKTsKICAgIHRvZ2dsZS5zZXRBdHRyaWJ1dGUoImFyaWEtZXhwYW5kZWQiLCBTdHJpbmcob3BlbikpOwogICAgdG9nZ2xlLnNldEF0dHJpYnV0ZSgiYXJpYS1sYWJlbCIsIG9wZW4gPyAiQ2xvc2UgbmF2aWdhdGlvbiIgOiAiT3BlbiBuYXZpZ2F0aW9uIik7CiAgfSk7Cn0KCmZ1bmN0aW9uIHJlbmRlckZvb3Rlcihjb25maWcpIHsKICBjb25zdCBmb290ZXIgPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgic2l0ZS1mb290ZXIiKTsKICBpZiAoIWZvb3RlcikgcmV0dXJuOwogIGNvbnN0IGNvbHVtbnMgPSBjb25maWcuZm9vdGVyLm1hcCgoY29sdW1uKSA9PiBgPHNlY3Rpb24gY2xhc3M9ImZvb3Rlci1jb2x1bW4iPgogICAgPGgyPiR7ZXNjYXBlSHRtbChjb2x1bW4udGl0bGUpfTwvaDI+CiAgICA8ZGl2IGNsYXNzPSJmb290ZXItbGlua3MiPiR7Y29sdW1uLmxpbmtzLm1hcCgobGluaykgPT4gYDxhIGhyZWY9IiR7bGluay5ocmVmIHx8IHNpdGVVcmwobGluay5wYXRoKX0iPiR7ZXNjYXBlSHRtbChsaW5rLmxhYmVsKX08L2E+YCkuam9pbigiIil9PC9kaXY+CiAgPC9zZWN0aW9uPmApLmpvaW4oIiIpOwogIGZvb3Rlci5jbGFzc05hbWUgPSAic2l0ZS1mb290ZXIiOwogIGZvb3Rlci5pbm5lckhUTUwgPSBgPGRpdiBjbGFzcz0iY29udGFpbmVyIj4KICAgIDxkaXYgY2xhc3M9ImZvb3Rlci1ncmlkIj4ke2NvbHVtbnN9PC9kaXY+CiAgICA8ZGl2IGNsYXNzPSJmb290ZXItYm90dG9tIj48c3Bhbj4ke2VzY2FwZUh0bWwoY29uZmlnLmNvcHlyaWdodCl9PC9zcGFuPjxzcGFuIGNsYXNzPSJtb25vIj4ke2VzY2FwZUh0bWwoY29uZmlnLmJyYW5kLmRvbWFpbil9PC9zcGFuPjwvZGl2PgogIDwvZGl2PmA7Cn0KCmZ1bmN0aW9uIHJlbmRlclNoZWxsRXJyb3IoaGVhZGVyLCBmb290ZXIpIHsKICBpZiAoaGVhZGVyKSBoZWFkZXIuaW5uZXJIVE1MID0gYDxkaXYgY2xhc3M9ImNvbnRhaW5lciBoZWFkZXItaW5uZXIiPjxhIGNsYXNzPSJicmFuZCIgaHJlZj0iJHtzaXRlVXJsKCJpbmRleC5odG1sIil9Ij5CQVNJUzwvYT48c3BhbiBjbGFzcz0iaW5saW5lLW5vdGljZSI+TmF2aWdhdGlvbiBjb3VsZCBub3QgYmUgbG9hZGVkLjwvc3Bhbj48L2Rpdj5gOwogIGlmIChmb290ZXIpIGZvb3Rlci5pbm5lckhUTUwgPSBgPGRpdiBjbGFzcz0iY29udGFpbmVyIGZvb3Rlci1ib3R0b20iPlJlc2VhcmNoIHByb3RvdHlwZSBvbmx5OyBub3QgaW52ZXN0bWVudCBhZHZpY2UuPC9kaXY+YDsKfQoKZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIHJlbmRlckxheW91dCgpIHsKICBjb25zdCBoZWFkZXIgPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgic2l0ZS1oZWFkZXIiKTsKICBjb25zdCBmb290ZXIgPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgic2l0ZS1mb290ZXIiKTsKICB0cnkgewogICAgY29uc3QgY29uZmlnID0gYXdhaXQgZ2V0U2l0ZUNvbmZpZygpOwogICAgcmVuZGVySGVhZGVyKGNvbmZpZyk7CiAgICByZW5kZXJGb290ZXIoY29uZmlnKTsKICAgIHJldHVybiBjb25maWc7CiAgfSBjYXRjaCAoZXJyb3IpIHsKICAgIGNvbnNvbGUuZXJyb3IoZXJyb3IpOwogICAgcmVuZGVyU2hlbGxFcnJvcihoZWFkZXIsIGZvb3Rlcik7CiAgICB0aHJvdyBlcnJvcjsKICB9Cn0K
+import { escapeHtml, getSiteConfig, siteUrl } from "./data-loader.js";
+
+function activeSection() {
+  const path = window.location.pathname;
+  if (path.includes("/strategies/")) return "strategies";
+  if (path.includes("/datasets/") || path.endsWith("/datasets.html")) return "datasets";
+  if (path.includes("/audits/")) return "audits";
+  if (path.includes("/briefs/")) return "briefs";
+  if (window.location.hash === "#methodology") return "methodology";
+  return "home";
+}
+
+function brandMarkup(config) {
+  return `<a class="brand" href="${siteUrl("index.html")}" aria-label="${escapeHtml(config.brand.wordmark)} home">
+    <img class="brand-mark" src="${siteUrl("assets/icons/favicon.svg")}" alt="" width="27" height="27">
+    <span>${escapeHtml(config.brand.wordmark)}</span>
+  </a>`;
+}
+
+function renderHeader(config) {
+  const header = document.getElementById("site-header");
+  if (!header) return;
+  const current = activeSection();
+  const links = config.navigation.map((item) => `<a class="nav-link${item.active === current ? " is-active" : ""}" href="${siteUrl(item.path)}"${item.active === current ? ' aria-current="page"' : ""}>${escapeHtml(item.label)}</a>`).join("");
+  const auth = config.features.auth_ui ? `<div class="auth-slot"><button class="auth-link" type="button">Log in</button><button class="button button-primary button-small" type="button">Sign up</button></div>` : "";
+  header.className = "site-header";
+  header.innerHTML = `<div class="container header-inner">
+    ${brandMarkup(config)}
+    <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">${links}</nav>
+    ${auth}
+    <button class="menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" aria-label="Open navigation">
+      <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M2 4h14M2 9h14M2 14h14" stroke="currentColor" stroke-width="1.4"/></svg>
+    </button>
+  </div>`;
+  const toggle = header.querySelector(".menu-toggle");
+  const nav = header.querySelector(".primary-nav");
+  toggle?.addEventListener("click", () => {
+    const open = nav.classList.toggle("is-open");
+    toggle.setAttribute("aria-expanded", String(open));
+    toggle.setAttribute("aria-label", open ? "Close navigation" : "Open navigation");
+  });
+}
+
+function renderFooter(config) {
+  const footer = document.getElementById("site-footer");
+  if (!footer) return;
+  const columns = config.footer.map((column) => `<section class="footer-column">
+    <h2>${escapeHtml(column.title)}</h2>
+    <div class="footer-links">${column.links.map((link) => `<a href="${link.href || siteUrl(link.path)}">${escapeHtml(link.label)}</a>`).join("")}</div>
+  </section>`).join("");
+  footer.className = "site-footer";
+  footer.innerHTML = `<div class="container">
+    <div class="footer-grid">${columns}</div>
+    <div class="footer-bottom"><span>${escapeHtml(config.copyright)}</span><span class="mono">${escapeHtml(config.brand.domain)}</span></div>
+  </div>`;
+}
+
+function renderShellError(header, footer) {
+  if (header) header.innerHTML = `<div class="container header-inner"><a class="brand" href="${siteUrl("index.html")}">BASIS</a><span class="inline-notice">Navigation could not be loaded.</span></div>`;
+  if (footer) footer.innerHTML = `<div class="container footer-bottom">Research prototype only; not investment advice.</div>`;
+}
+
+export async function renderLayout() {
+  const header = document.getElementById("site-header");
+  const footer = document.getElementById("site-footer");
+  try {
+    const config = await getSiteConfig();
+    renderHeader(config);
+    renderFooter(config);
+    return config;
+  } catch (error) {
+    console.error(error);
+    renderShellError(header, footer);
+    throw error;
+  }
+}

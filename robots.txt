@@ -1,1 +1,4 @@
-VXNlci1hZ2VudDogKgpBbGxvdzogLwoKU2l0ZW1hcDogaHR0cHM6Ly9wbGFpbi1sb2cuZ2l0aHViLmlvL2Jhc2lzbm90ZXMtbGFiL3NpdGVtYXAueG1sCg==
+User-agent: *
+Allow: /
+
+Sitemap: https://plain-log.github.io/basisnotes-lab/sitemap.xml

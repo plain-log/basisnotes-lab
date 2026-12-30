@@ -1,1 +1,45 @@
-aW1wb3J0IHsgZXNjYXBlSHRtbCwgZm9ybWF0RGF0ZSwgZ2V0RGF0YXNldCwgZ2V0RGF0YXNldHMsIHNpdGVVcmwgfSBmcm9tICIuL2RhdGEtbG9hZGVyLmpzIjsKaW1wb3J0IHsgcmVuZGVyTGF5b3V0IH0gZnJvbSAiLi9sYXlvdXQuanMiOwoKYXN5bmMgZnVuY3Rpb24gcmVzb2x2ZUlkKCkgewogIGNvbnN0IHJlcXVlc3RlZCA9IG5ldyBVUkxTZWFyY2hQYXJhbXMod2luZG93LmxvY2F0aW9uLnNlYXJjaCkuZ2V0KCJpZCIpOwogIGlmIChyZXF1ZXN0ZWQpIHJldHVybiByZXF1ZXN0ZWQ7CiAgY29uc3QgZGF0YXNldHMgPSBhd2FpdCBnZXREYXRhc2V0cygpOwogIGlmICghZGF0YXNldHMubGVuZ3RoKSB0aHJvdyBuZXcgRXJyb3IoIk5vIGRhdGFzZXRzIGFyZSBhdmFpbGFibGUuIik7CiAgcmV0dXJuIGRhdGFzZXRzWzBdLmRhdGFzZXRfaWQ7Cn0KCmZ1bmN0aW9uIHJlbmRlcihkYXRhc2V0KSB7CiAgZG9jdW1lbnQudGl0bGUgPSBgJHtkYXRhc2V0Lm5hbWV9IHwgQkFTSVNgOwogIGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCJkYXRhc2V0LXRpdGxlIikudGV4dENvbnRlbnQgPSBkYXRhc2V0Lm5hbWU7CiAgZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoImRhdGFzZXQtZGVzY3JpcHRpb24iKS50ZXh0Q29udGVudCA9IGRhdGFzZXQuZGVzY3JpcHRpb247CiAgZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoImRhdGFzZXQtdGFncyIpLmlubmVySFRNTCA9IGRhdGFzZXQubWFya2V0cy5tYXAoKG1hcmtldCkgPT4gYDxzcGFuIGNsYXNzPSJ0YWciPiR7ZXNjYXBlSHRtbChtYXJrZXQpfTwvc3Bhbj5gKS5qb2luKCIiKTsKICBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgiZGF0YXNldC1zY2hlbWEiKS5pbm5lckhUTUwgPSBkYXRhc2V0LnNjaGVtYV9wcmV2aWV3Lm1hcCgoZmllbGQpID0+IGA8bGk+PHN0cm9uZz4ke2VzY2FwZUh0bWwoZmllbGQubmFtZSl9PC9zdHJvbmc+PHNwYW4+JHtlc2NhcGVIdG1sKGZpZWxkLnR5cGUpfTwvc3Bhbj48L2xpPmApLmpvaW4oIiIpOwogIGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCJkYXRhc2V0LWNvdmVyYWdlIikuaW5uZXJIVE1MID0gT2JqZWN0LmVudHJpZXMoZGF0YXNldC5zYW1wbGVfY292ZXJhZ2UpLm1hcCgoW2xhYmVsLCB2YWx1ZV0pID0+IGA8ZGl2IGNsYXNzPSJtZXRhLWl0ZW0iPjxzcGFuIGNsYXNzPSJtZXRhLWxhYmVsIj4ke2VzY2FwZUh0bWwobGFiZWwucmVwbGFjZUFsbCgiXyIsICIgIikpfTwvc3Bhbj48c3Ryb25nIGNsYXNzPSJtZXRhLXZhbHVlIj4ke2VzY2FwZUh0bWwodmFsdWUpfTwvc3Ryb25nPjwvZGl2PmApLmpvaW4oIiIpOwogIGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCJkYXRhc2V0LWZhY3RzIikuaW5uZXJIVE1MID0gWwogICAgWyJEYXRhc2V0IElEIiwgZGF0YXNldC5kYXRhc2V0X2lkXSwgWyJGcmVxdWVuY3kiLCBkYXRhc2V0LmZyZXF1ZW5jeV0sIFsiU3RhcnQgZGF0ZSIsIGZvcm1hdERhdGUoZGF0YXNldC5zdGFydF9kYXRlKV0sCiAgICBbIlBvaW50LWluLVRpbWUiLCBkYXRhc2V0LnBvaW50X2luX3RpbWUgPyAiWWVzIiA6ICJObyJdLCBbIk1hcmtldHMiLCBkYXRhc2V0Lm1hcmtldHMuam9pbigiLCAiKV0KICBdLm1hcCgoW2xhYmVsLCB2YWx1ZV0pID0+IGA8ZGl2IGNsYXNzPSJkYXRhLXNwZWMiPjxkdD4ke2xhYmVsfTwvZHQ+PGRkPiR7ZXNjYXBlSHRtbCh2YWx1ZSl9PC9kZD48L2Rpdj5gKS5qb2luKCIiKTsKICBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgiZGF0YXNldC1qc29ubGQiKS50ZXh0Q29udGVudCA9IEpTT04uc3RyaW5naWZ5KHsKICAgICJAY29udGV4dCI6ICJodHRwczovL3NjaGVtYS5vcmciLCAiQHR5cGUiOiAiRGF0YXNldCIsIG5hbWU6IGRhdGFzZXQubmFtZSwKICAgIGRlc2NyaXB0aW9uOiBkYXRhc2V0LmRlc2NyaXB0aW9uLCBpZGVudGlmaWVyOiBkYXRhc2V0LmRhdGFzZXRfaWQsCiAgICB0ZW1wb3JhbENvdmVyYWdlOiBgJHtkYXRhc2V0LnN0YXJ0X2RhdGV9Ly4uYCwgY3JlYXRvcjogeyAiQHR5cGUiOiAiT3JnYW5pemF0aW9uIiwgbmFtZTogIkJhc2lzIiB9CiAgfSk7Cn0KCmFzeW5jIGZ1bmN0aW9uIGluaXQoKSB7CiAgdHJ5IHsKICAgIGF3YWl0IHJlbmRlckxheW91dCgpOwogICAgY29uc3QgZGF0YXNldCA9IGF3YWl0IGdldERhdGFzZXQoYXdhaXQgcmVzb2x2ZUlkKCkpOwogICAgcmVuZGVyKGRhdGFzZXQpOwogICAgZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoImRhdGFzZXQtc3RhdHVzIikuaGlkZGVuID0gdHJ1ZTsKICAgIGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCJkYXRhc2V0LWNvbnRlbnQiKS5oaWRkZW4gPSBmYWxzZTsKICB9IGNhdGNoIChlcnJvcikgewogICAgY29uc29sZS5lcnJvcihlcnJvcik7CiAgICBjb25zdCBzdGF0dXMgPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgiZGF0YXNldC1zdGF0dXMiKTsKICAgIHN0YXR1cy5jbGFzc0xpc3QuYWRkKCJpbmxpbmUtZXJyb3IiKTsKICAgIHN0YXR1cy5pbm5lckhUTUwgPSBgVGhpcyBkYXRhc2V0IGNvdWxkIG5vdCBiZSBsb2FkZWQuIFJldHVybiB0byB0aGUgPGEgY2xhc3M9InRleHQtbGluayIgaHJlZj0iJHtzaXRlVXJsKCJkYXRhc2V0cy5odG1sIil9Ij5kYXRhc2V0IGNhdGFsb2d1ZTwvYT4uYDsKICB9Cn0KCmluaXQoKTsK
+import { escapeHtml, formatDate, getDataset, getDatasets, siteUrl } from "./data-loader.js";
+import { renderLayout } from "./layout.js";
+
+async function resolveId() {
+  const requested = new URLSearchParams(window.location.search).get("id");
+  if (requested) return requested;
+  const datasets = await getDatasets();
+  if (!datasets.length) throw new Error("No datasets are available.");
+  return datasets[0].dataset_id;
+}
+
+function render(dataset) {
+  document.title = `${dataset.name} | BASIS`;
+  document.getElementById("dataset-title").textContent = dataset.name;
+  document.getElementById("dataset-description").textContent = dataset.description;
+  document.getElementById("dataset-tags").innerHTML = dataset.markets.map((market) => `<span class="tag">${escapeHtml(market)}</span>`).join("");
+  document.getElementById("dataset-schema").innerHTML = dataset.schema_preview.map((field) => `<li><strong>${escapeHtml(field.name)}</strong><span>${escapeHtml(field.type)}</span></li>`).join("");
+  document.getElementById("dataset-coverage").innerHTML = Object.entries(dataset.sample_coverage).map(([label, value]) => `<div class="meta-item"><span class="meta-label">${escapeHtml(label.replaceAll("_", " "))}</span><strong class="meta-value">${escapeHtml(value)}</strong></div>`).join("");
+  document.getElementById("dataset-facts").innerHTML = [
+    ["Dataset ID", dataset.dataset_id], ["Frequency", dataset.frequency], ["Start date", formatDate(dataset.start_date)],
+    ["Point-in-Time", dataset.point_in_time ? "Yes" : "No"], ["Markets", dataset.markets.join(", ")]
+  ].map(([label, value]) => `<div class="data-spec"><dt>${label}</dt><dd>${escapeHtml(value)}</dd></div>`).join("");
+  document.getElementById("dataset-jsonld").textContent = JSON.stringify({
+    "@context": "https://schema.org", "@type": "Dataset", name: dataset.name,
+    description: dataset.description, identifier: dataset.dataset_id,
+    temporalCoverage: `${dataset.start_date}/..`, creator: { "@type": "Organization", name: "Basis" }
+  });
+}
+
+async function init() {
+  try {
+    await renderLayout();
+    const dataset = await getDataset(await resolveId());
+    render(dataset);
+    document.getElementById("dataset-status").hidden = true;
+    document.getElementById("dataset-content").hidden = false;
+  } catch (error) {
+    console.error(error);
+    const status = document.getElementById("dataset-status");
+    status.classList.add("inline-error");
+    status.innerHTML = `This dataset could not be loaded. Return to the <a class="text-link" href="${siteUrl("datasets.html")}">dataset catalogue</a>.`;
+  }
+}
+
+init();

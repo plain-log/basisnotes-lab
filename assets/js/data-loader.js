@@ -1,1 +1,107 @@
-Y29uc3QgU0lURV9ST09UID0gbmV3IFVSTCgiLi4vLi4vIiwgaW1wb3J0Lm1ldGEudXJsKTsKY29uc3QgY2FjaGUgPSBuZXcgTWFwKCk7CgpleHBvcnQgZnVuY3Rpb24gc2l0ZVVybChwYXRoID0gIiIpIHsKICByZXR1cm4gbmV3IFVSTChwYXRoLCBTSVRFX1JPT1QpLmhyZWY7Cn0KCmFzeW5jIGZ1bmN0aW9uIGZldGNoSnNvbihwYXRoKSB7CiAgY29uc3QgcmVzcG9uc2UgPSBhd2FpdCBmZXRjaChzaXRlVXJsKHBhdGgpKTsKICBpZiAoIXJlc3BvbnNlLm9rKSB0aHJvdyBuZXcgRXJyb3IoYERhdGEgcmVxdWVzdCBmYWlsZWQgKCR7cmVzcG9uc2Uuc3RhdHVzfSk6ICR7cGF0aH1gKTsKICByZXR1cm4gcmVzcG9uc2UuanNvbigpOwp9CgpmdW5jdGlvbiBjYWNoZWRKc29uKHBhdGgpIHsKICBpZiAoIWNhY2hlLmhhcyhwYXRoKSkgewogICAgY2FjaGUuc2V0KHBhdGgsIGZldGNoSnNvbihwYXRoKS5jYXRjaCgoZXJyb3IpID0+IHsKICAgICAgY2FjaGUuZGVsZXRlKHBhdGgpOwogICAgICB0aHJvdyBlcnJvcjsKICAgIH0pKTsKICB9CiAgcmV0dXJuIGNhY2hlLmdldChwYXRoKTsKfQoKZXhwb3J0IGZ1bmN0aW9uIGdldFNpdGVDb25maWcoKSB7CiAgcmV0dXJuIGNhY2hlZEpzb24oImRhdGEvc2l0ZS1jb25maWcuanNvbiIpOwp9CgpleHBvcnQgZnVuY3Rpb24gZ2V0U3RyYXRlZ3lJbmRleCgpIHsKICByZXR1cm4gY2FjaGVkSnNvbigiZGF0YS9zdHJhdGVnaWVzL3N0cmF0ZWd5X2luZGV4Lmpzb24iKTsKfQoKZXhwb3J0IGZ1bmN0aW9uIGdldERhdGFzZXRzKCkgewogIHJldHVybiBjYWNoZWRKc29uKCJkYXRhL2RhdGFzZXRzLmpzb24iKTsKfQoKZnVuY3Rpb24gYXNzZXJ0SWQoaWQsIGtpbmQpIHsKICBpZiAoIS9eW2EtejAtOV9dKyQvLnRlc3QoaWQgfHwgIiIpKSB0aHJvdyBuZXcgRXJyb3IoYEludmFsaWQgJHtraW5kfSBJRC5gKTsKfQoKZnVuY3Rpb24gc3RyYXRlZ3lGaWxlVXJsKGlkLCBmaWxlKSB7CiAgYXNzZXJ0SWQoaWQsICJzdHJhdGVneSIpOwogIHJldHVybiBgZGF0YS9zdHJhdGVnaWVzL2J5X2lkLyR7aWR9LyR7ZmlsZX0uanNvbmA7Cn0KCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBnZXRTdHJhdGVneShpZCkgewogIGNvbnN0IFttZXRhLCBkYWlseU5hdiwgcmViYWxhbmNlTG9nLCBkYWlseUhvbGRpbmdzXSA9IGF3YWl0IFByb21pc2UuYWxsKFsKICAgIGNhY2hlZEpzb24oc3RyYXRlZ3lGaWxlVXJsKGlkLCAibWV0YSIpKSwKICAgIGNhY2hlZEpzb24oc3RyYXRlZ3lGaWxlVXJsKGlkLCAiZGFpbHlfbmF2IikpLAogICAgY2FjaGVkSnNvbihzdHJhdGVneUZpbGVVcmwoaWQsICJyZWJhbGFuY2VfbG9nIikpLAogICAgY2FjaGVkSnNvbihzdHJhdGVneUZpbGVVcmwoaWQsICJkYWlseV9ob2xkaW5ncyIpKQogIF0pOwogIHJldHVybiB7IG1ldGEsIGRhaWx5TmF2LCByZWJhbGFuY2VMb2csIGRhaWx5SG9sZGluZ3MgfTsKfQoKZXhwb3J0IGZ1bmN0aW9uIGdldFN0cmF0ZWd5VXJsKGlkKSB7CiAgYXNzZXJ0SWQoaWQsICJzdHJhdGVneSIpOwogIGNvbnN0IHVybCA9IG5ldyBVUkwoc2l0ZVVybCgic3RyYXRlZ2llcy9kZXRhaWwuaHRtbCIpKTsKICB1cmwuc2VhcmNoUGFyYW1zLnNldCgiaWQiLCBpZCk7CiAgcmV0dXJuIHVybC5ocmVmOwp9CgpleHBvcnQgZnVuY3Rpb24gZ2V0RGF0YXNldFVybChpZCkgewogIGFzc2VydElkKGlkLCAiZGF0YXNldCIpOwogIGNvbnN0IHVybCA9IG5ldyBVUkwoc2l0ZVVybCgiZGF0YXNldHMvZGV0YWlsLmh0bWwiKSk7CiAgdXJsLnNlYXJjaFBhcmFtcy5zZXQoImlkIiwgaWQpOwogIHJldHVybiB1cmwuaHJlZjsKfQoKZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIGdldERhdGFzZXQoaWQpIHsKICBhc3NlcnRJZChpZCwgImRhdGFzZXQiKTsKICBjb25zdCBkYXRhc2V0cyA9IGF3YWl0IGdldERhdGFzZXRzKCk7CiAgY29uc3QgZGF0YXNldCA9IGRhdGFzZXRzLmZpbmQoKGl0ZW0pID0+IGl0ZW0uZGF0YXNldF9pZCA9PT0gaWQpOwogIGlmICghZGF0YXNldCkgdGhyb3cgbmV3IEVycm9yKGBEYXRhc2V0IG5vdCBmb3VuZDogJHtpZH1gKTsKICByZXR1cm4gZGF0YXNldDsKfQoKZXhwb3J0IGZ1bmN0aW9uIGVzY2FwZUh0bWwodmFsdWUpIHsKICByZXR1cm4gU3RyaW5nKHZhbHVlID8/ICIiKS5yZXBsYWNlKC9bJjw+JyJdL2csIChjaGFyYWN0ZXIpID0+ICh7CiAgICAiJiI6ICImYW1wOyIsICI8IjogIiZsdDsiLCAiPiI6ICImZ3Q7IiwgIiciOiAiJiMzOTsiLCAnIic6ICImcXVvdDsiCiAgfSlbY2hhcmFjdGVyXSk7Cn0KCmV4cG9ydCBmdW5jdGlvbiBmb3JtYXROdW1iZXIodmFsdWUsIGRpZ2l0cyA9IDIpIHsKICBjb25zdCBudW1iZXIgPSBOdW1iZXIodmFsdWUpOwogIGlmICghTnVtYmVyLmlzRmluaXRlKG51bWJlcikpIHJldHVybiAiTi9BIjsKICByZXR1cm4gbmV3IEludGwuTnVtYmVyRm9ybWF0KCJlbi1VUyIsIHsKICAgIG1pbmltdW1GcmFjdGlvbkRpZ2l0czogZGlnaXRzLAogICAgbWF4aW11bUZyYWN0aW9uRGlnaXRzOiBkaWdpdHMKICB9KS5mb3JtYXQobnVtYmVyKTsKfQoKZXhwb3J0IGZ1bmN0aW9uIGZvcm1hdFBjdCh2YWx1ZSwgeyBzaWduZWQgPSBmYWxzZSwgZGlnaXRzID0gMSB9ID0ge30pIHsKICBjb25zdCBudW1iZXIgPSBOdW1iZXIodmFsdWUpOwogIGlmICghTnVtYmVyLmlzRmluaXRlKG51bWJlcikpIHJldHVybiAiTi9BIjsKICBjb25zdCBzaWduID0gc2lnbmVkICYmIG51bWJlciA+IDAgPyAiKyIgOiAiIjsKICByZXR1cm4gYCR7c2lnbn0ke2Zvcm1hdE51bWJlcihudW1iZXIgKiAxMDAsIGRpZ2l0cyl9JWA7Cn0KCmV4cG9ydCBmdW5jdGlvbiBmb3JtYXRXZWlnaHQodmFsdWUpIHsKICByZXR1cm4gZm9ybWF0UGN0KHZhbHVlLCB7IGRpZ2l0czogMiB9KTsKfQoKZXhwb3J0IGZ1bmN0aW9uIGZvcm1hdERhdGUodmFsdWUpIHsKICBpZiAodHlwZW9mIHZhbHVlICE9PSAic3RyaW5nIiB8fCAhL15cZHs0fS1cZHsyfS1cZHsyfSQvLnRlc3QodmFsdWUpKSByZXR1cm4gIk4vQSI7CiAgY29uc3QgZGF0ZSA9IG5ldyBEYXRlKGAke3ZhbHVlfVQwMDowMDowMFpgKTsKICByZXR1cm4gTnVtYmVyLmlzTmFOKGRhdGUuZ2V0VGltZSgpKSA/ICJOL0EiIDogdmFsdWU7Cn0K
+const SITE_ROOT = new URL("../../", import.meta.url);
+const cache = new Map();
+
+export function siteUrl(path = "") {
+  return new URL(path, SITE_ROOT).href;
+}
+
+async function fetchJson(path) {
+  const response = await fetch(siteUrl(path));
+  if (!response.ok) throw new Error(`Data request failed (${response.status}): ${path}`);
+  return response.json();
+}
+
+function cachedJson(path) {
+  if (!cache.has(path)) {
+    cache.set(path, fetchJson(path).catch((error) => {
+      cache.delete(path);
+      throw error;
+    }));
+  }
+  return cache.get(path);
+}
+
+export function getSiteConfig() {
+  return cachedJson("data/site-config.json");
+}
+
+export function getStrategyIndex() {
+  return cachedJson("data/strategies/strategy_index.json");
+}
+
+export function getDatasets() {
+  return cachedJson("data/datasets.json");
+}
+
+function assertId(id, kind) {
+  if (!/^[a-z0-9_]+$/.test(id || "")) throw new Error(`Invalid ${kind} ID.`);
+}
+
+function strategyFileUrl(id, file) {
+  assertId(id, "strategy");
+  return `data/strategies/by_id/${id}/${file}.json`;
+}
+
+export async function getStrategy(id) {
+  const [meta, dailyNav, rebalanceLog, dailyHoldings] = await Promise.all([
+    cachedJson(strategyFileUrl(id, "meta")),
+    cachedJson(strategyFileUrl(id, "daily_nav")),
+    cachedJson(strategyFileUrl(id, "rebalance_log")),
+    cachedJson(strategyFileUrl(id, "daily_holdings"))
+  ]);
+  return { meta, dailyNav, rebalanceLog, dailyHoldings };
+}
+
+export function getStrategyUrl(id) {
+  assertId(id, "strategy");
+  const url = new URL(siteUrl("strategies/detail.html"));
+  url.searchParams.set("id", id);
+  return url.href;
+}
+
+export function getDatasetUrl(id) {
+  assertId(id, "dataset");
+  const url = new URL(siteUrl("datasets/detail.html"));
+  url.searchParams.set("id", id);
+  return url.href;
+}
+
+export async function getDataset(id) {
+  assertId(id, "dataset");
+  const datasets = await getDatasets();
+  const dataset = datasets.find((item) => item.dataset_id === id);
+  if (!dataset) throw new Error(`Dataset not found: ${id}`);
+  return dataset;
+}
+
+export function escapeHtml(value) {
+  return String(value ?? "").replace(/[&<>'"]/g, (character) => ({
+    "&": "&amp;", "<": "&lt;", ">": "&gt;", "'": "&#39;", '"': "&quot;"
+  })[character]);
+}
+
+export function formatNumber(value, digits = 2) {
+  const number = Number(value);
+  if (!Number.isFinite(number)) return "N/A";
+  return new Intl.NumberFormat("en-US", {
+    minimumFractionDigits: digits,
+    maximumFractionDigits: digits
+  }).format(number);
+}
+
+export function formatPct(value, { signed = false, digits = 1 } = {}) {
+  const number = Number(value);
+  if (!Number.isFinite(number)) return "N/A";
+  const sign = signed && number > 0 ? "+" : "";
+  return `${sign}${formatNumber(number * 100, digits)}%`;
+}
+
+export function formatWeight(value) {
+  return formatPct(value, { digits: 2 });
+}
+
+export function formatDate(value) {
+  if (typeof value !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return "N/A";
+  const date = new Date(`${value}T00:00:00Z`);
+  return Number.isNaN(date.getTime()) ? "N/A" : value;
+}

@@ -1,1 +1,5 @@
-PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MCA0MCIgZmlsbD0ibm9uZSI+CiAgPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjM4IiBoZWlnaHQ9IjM4IiByeD0iNCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMGYxNzJhIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDxwYXRoIGQ9Ik0xMCAyOVYxMWg4LjJjNC40IDAgNi44IDEuOCA2LjggNSAwIDItMS4xIDMuNS0zLjEgNC4yIDIuNy42IDQuMSAyLjEgNC4xIDQuNCAwIDMuMS0yLjYgNC40LTcuMiA0LjRIMTBaIiBzdHJva2U9IiMyNTYzYzkiIHN0cm9rZS13aWR0aD0iMS44Ii8+CiAgPHBhdGggZD0iTTE1IDE1djEwbTAtNWg1LjUiIHN0cm9rZT0iIzBmMTcyYSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPC9zdmc+Cg==
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none">
+  <rect x="1" y="1" width="38" height="38" rx="4" fill="#fff" stroke="#0f172a" stroke-width="1.5"/>
+  <path d="M10 29V11h8.2c4.4 0 6.8 1.8 6.8 5 0 2-1.1 3.5-3.1 4.2 2.7.6 4.1 2.1 4.1 4.4 0 3.1-2.6 4.4-7.2 4.4H10Z" stroke="#2563c9" stroke-width="1.8"/>
+  <path d="M15 15v10m0-5h5.5" stroke="#0f172a" stroke-width="1.5"/>
+</svg>

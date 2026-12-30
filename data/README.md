@@ -1,1 +1,118 @@
-IyBCQVNJUyDmlbDmja7lpZHnuqbkuI7mm7/mjaLmjIfljZcKCuacrOebruW9leWPquaPkOS+m+WJjeerr+WOn+Wei+aJgOmcgOeahOehruWumuaAp+iZmuaLn+aVsOaNruOAgumhtemdouWFqOmDqOmAmui/hyBgYXNzZXRzL2pzL2RhdGEtbG9hZGVyLmpzYCDor7vlj5bmlbDmja7vvJvkuJrliqHohJrmnKzkuI3lvpfoh6rooYzmi7zmjqUgYGZldGNoKClgIOi3r+W+hOOAggoKIyMgMS4g5paH5Lu25YiG5belCgpgYGB0ZXh0CmRhdGEvCuKUnOKUgOKUgCBzaXRlLWNvbmZpZy5qc29uCuKUnOKUgOKUgCBkYXRhc2V0cy5qc29uCuKUlOKUgOKUgCBzdHJhdGVnaWVzLwogICAg4pSc4pSA4pSAIHN0cmF0ZWd5X2luZGV4Lmpzb24KICAgIOKUlOKUgOKUgCBieV9pZC88c3RyYXRlZ3lfaWQ+LwogICAgICAgIOKUnOKUgOKUgCBtZXRhLmpzb24KICAgICAgICDilJzilIDilIAgZGFpbHlfbmF2Lmpzb24KICAgICAgICDilJzilIDilIAgcmViYWxhbmNlX2xvZy5qc29uCiAgICAgICAg4pSU4pSA4pSAIGRhaWx5X2hvbGRpbmdzLmpzb24KYGBgCgotIOmmlumhteS4juetlueVpeebruW9leWPquivu+WPliBgc3RyYXRlZ3lfaW5kZXguanNvbmDjgIIKLSDnrZbnlaXor6bmg4XpobXmjIkgVVJMIOS4reeahCBgaWRgIOW5tuihjOivu+WPluWvueW6lOebruW9leS4i+eahCA0IOS4quaWh+S7tuOAggotIOaVsOaNrumbhuebruW9leivu+WPliBgZGF0YXNldHMuanNvbmDvvIzmlbDmja7pm4bor6bmg4XmjIkgYGRhdGFzZXRfaWRgIOWPluWFtuS4reS4gOadoeOAggotIOaWsOWinuetlueVpeaXtu+8jOe0ouW8leadoeebruS4jiBgYnlfaWQvPHN0cmF0ZWd5X2lkPi9gIOebruW9leW/hemhu+S9v+eUqOWQjOS4gOS4qiBJRO+8m0lEIOS7heWFgeiuuOWwj+WGmeWtl+avjeOAgeaVsOWtl+S4juS4i+WIkue6v+OAggoKIyMgMi4g5Zub6KGo5a2X5q615aWR57qmCgojIyMg6KGoIDHvvJrnrZbnlaXkuLvooaggYG1ldGEuanNvbmAKCuWNleS4quWvueixoeOAguW/heWhq+Wtl+aute+8mgoKfCDlrZfmrrUgfCDnsbvlnosgLyDlj6PlvoQgfAp8LS0tfC0tLXwKfCBgc3RyYXRlZ3lfaWRgLCBgdGl0bGVgLCBgc2hvcnRfc291cmNlYCwgYGFic3RyYWN0YCB8IOWtl+espuS4siB8CnwgYHRhZ3NgLCBgY2hhcmFjdGVyaXN0aWNzYCB8IOWtl+espuS4suaVsOe7hCB8CnwgYGFzc2V0X2NsYXNzYCwgYHVuaXZlcnNlYCwgYHJlYmFsYW5jZV9mcmVxYCwgYGJlbmNobWFya19uYW1lYCB8IOWtl+espuS4siB8CnwgYGluY2VwdGlvbl9kYXRlYCwgYGxhc3RfdXBkYXRlZGAgfCBgWVlZWS1NTS1ERGAgfAp8IGBzdGF0dXNgLCBgZmVhdHVyZWRgLCBgYWNjZXNzYCB8IOeKtuaAgeWtl+espuS4suOAgeW4g+WwlOWAvOOAgWBwdWJsaWNgIOaIliBgZ2F0ZWRgIHwKfCBgbWV0cmljc2AgfCDlkKsgYHJlZmVyZW5jZV9zaGFycGVgLCBgc2hhcnBlYCwgYG9vc19zaGFycGVgLCBgY2FncmAsIGB2b2xhdGlsaXR5YCwgYG1heF9kcmF3ZG93bmAsIGBjYWxtYXJgIHwKfCBgYmVuY2htYXJrX21ldHJpY3NgIHwg5ZCrIGBjYWdyYCwgYHZvbGF0aWxpdHlgLCBgc2hhcnBlYCwgYG1heF9kcmF3ZG93bmAsIGBjYWxtYXJgIHwKfCBgYW5udWFsX3JldHVybnNgIHwg5pWw57uE77yaYHllYXJgLCBgc3RyYXRlZ3lfcmV0dXJuYCwgYGJlbmNobWFya19yZXR1cm5gLCBgbWF4X2RyYXdkb3duYCB8CnwgYHBzZXVkb19jb2RlYCB8IOWtl+espuS4suaVsOe7hO+8m+WPquWGmeinhOWIme+8jOS4jeaUvuWOn+Wni+a6kOeggSB8CnwgYHJlZmVyZW5jZXNgIHwg5pWw57uE77yaYGNpdGF0aW9uYCwgYHVybGDvvJvml6Dpk77mjqXml7YgYHVybGAg55WZ56m6IHwKfCBgYXVkaXRfbm90ZXNgIHwg5a2X56ym5Liy5pWw57uE77yM5YaZ5piO5oiQ5pys44CB5pe254K544CB5bGA6ZmQ5LiO6K+B5Lyq54K5IHwKCmBzdHJhdGVneV9pbmRleC5qc29uYCDmmK/ooaggMSDnmoTovbvph4/lrZDpm4bvvIzlj6rkv53nlZnliJfooajjgIHnrZvpgInkuI7ljaHniYfmiYDpnIDlrZfmrrXvvIzkuI3mlL7mkZjopoHplb/mlofmnKzjgIHlubTluqbmlbDnu4TjgIHkvKrku6PnoIHmiJblrqHorqHplb/mlofjgIIKCiMjIyDooaggMu+8muaXpeW6puW6j+WIlyBgZGFpbHlfbmF2Lmpzb25gCgrmjInml6XmnJ/ljYfluo/nmoTmlbDnu4TvvJoKCnwg5a2X5q61IHwg57G75Z6LIC8g5Y+j5b6EIHwKfC0tLXwtLS18CnwgYHRyYWRlX2RhdGVgIHwgYFlZWVktTU0tRERgIHwKfCBgZGFpbHlfcmV0dXJuYCwgYGJlbmNobWFya19kYWlseV9yZXR1cm5gIHwg5bCP5pWw5pel5pS255uK77yM5L6L5aaCIGAwLjAwMjFgIOihqOekuiAwLjIxJSB8CnwgYG5hdmAsIGBiZW5jaG1hcmtfbmF2YCB8IOWIneWni+S4uiAxIOeahOe0r+iuoeWHgOWAvCB8CnwgYGRyYXdkb3duYCwgYGJlbmNobWFya19kcmF3ZG93bmAgfCDnm7jlr7nljoblj7Lpq5jngrnnmoTotJ/lsI/mlbDmiJYgMCB8CgojIyMg6KGoIDPvvJrosIPku5PorrDlvZUgYHJlYmFsYW5jZV9sb2cuanNvbmAKCuaVsOe7hOWtl+aute+8mmByZWJhbGFuY2VfZGF0ZWAsIGBhc3NldF9pZGAsIGBhc3NldF9uYW1lYCwgYHByZXZfd2VpZ2h0YCwgYHRhcmdldF93ZWlnaHRgLCBgd2VpZ2h0X2NoYW5nZWDjgILmnYPph43lnYfkuLrlsI/mlbDvvJvlkIzkuIDosIPku5Pml6XlrozmlbTnm67moIfnu4TlkIjnmoQgYHRhcmdldF93ZWlnaHRgIOWQiOiuoeW6lOS4uiAxLjDjgIIKCiMjIyDooaggNO+8muaMgeS7k+iusOW9lSBgZGFpbHlfaG9sZGluZ3MuanNvbmAKCuaVsOe7hOWtl+aute+8mmB0cmFkZV9kYXRlYCwgYGFzc2V0X2lkYCwgYGFzc2V0X25hbWVgLCBgbWFya2V0YCwgYGRyaWZ0X3dlaWdodGAsIGBhc3NldF9kYWlseV9yZXR1cm5g44CC5ZCM5LiA562W55Wl44CB5ZCM5LiA5pel5pyf55qEIGBkcmlmdF93ZWlnaHRgIOWQiOiuoeW/hemhu+S4uiAxLjDvvIzlhYHorrggYMKxMC4wMDAxYCDmta7ngrnor6/lt67jgIIKCioq5Lya6K6h57qq5b6L77yaKirnrZbnlaXlm5vooajkuI3lvpflvJXlhaXku7vkvZXku7fmoLzjgIHogqHmlbDjgIHmlbDph4/jgIHluILlgLzmiJbnjrDph5Hph5Hpop3lrZfmrrXjgILliY3nq6/lj6rmtojotLnotYTkuqfmlLbnm4rnjofkuI7lvZLkuIDljJbmvILnp7vmnYPph43jgILmiYDmnInmlLbnm4rnjofjgIHms6LliqjnjofjgIHlm57mkqTkuI7mnYPph43lnYflrZjkuLrlsI/mlbDvvIzkuI3lrZjluKYgYCVgIOeahOWtl+espuS4suOAggoKIyMgMy4g5pWw5o2u6ZuG5LiO56uZ54K56YWN572uCgpgZGF0YXNldHMuanNvbmAg5q+P5p2h6K6w5b2V5YyF5ZCr77yaCgotIGBkYXRhc2V0X2lkYCwgYG5hbWVgLCBgbWFya2V0c2AsIGBmcmVxdWVuY3lgLCBgc3RhcnRfZGF0ZWAsIGBwb2ludF9pbl90aW1lYCwgYGRlc2NyaXB0aW9uYOOAggotIGBzY2hlbWFfcHJldmlld2DvvJrnlLEgYHsgIm5hbWUiOiAiZmllbGQiLCAidHlwZSI6ICJmbG9hdDY0IiB9YCDlvaLlvI/nmoTlrZfmrrXlr7nosaHnu4TmiJDjgIIKLSBgc2FtcGxlX2NvdmVyYWdlYO+8mumUruS4uuimhueblue7tOW6pu+8jOWAvOS4uuWPr+ebtOaOpeWxleekuueahOWtl+espuS4suOAggoKYHNpdGUtY29uZmlnLmpzb25gIOmbhuS4reeuoeeQhuWTgeeJjOOAgeaWh+ahiOOAgeWvvOiIquOAgemhteiEmuOAgei3r+eUseS4jueJueaAp+W8gOWFs+OAguW9k+WJjSBgYXV0aF91aWAsIGBwcmljaW5nX3BhZ2VgLCBgcGF5d2FsbF9nYXRlYCwgYG1jcF9zZWN0aW9uYCwgYGNvZGVfdGFiYCwgYGNvb2tpZV9iYW5uZXJgIOWdh+S4uiBgZmFsc2Vg44CCCgotIGBwYXl3YWxsX2dhdGU9dHJ1ZWAg5LiU562W55WlIGBhY2Nlc3M9ImdhdGVkImAg5pe277yM6K+m5oOF6aG16KGo546w5Yy65ZCv55SoIGAuaXMtZ2F0ZWRgIOmUgeaAgee7hOS7tu+8m+m7mOiupOS4jeWMheWQq+aUr+S7mOa1geeoi+OAggotIGBjb2RlX3RhYj10cnVlYCDkuJQgYG1ldGEuanNvbmAg5o+Q5L6bIGBjb2RlYCDlrZfmrrXml7bvvIzlj7PmoI/miY3mmL7npLrluKbooYzlj7fnmoTnrYnlrr3ku6PnoIHmqKHlnZfvvJvlvZPliY3pu5jorqTlhbPpl63kuJTkuI3lsZXnpLrljp/lp4vmupDnoIHjgIIKLSBgcm91dGVzYCDkuK3nmoQgYG1jcGAsIGBwcmljaW5nYCwgYGRvY3NgIOS7heS4uuacquadpei3r+W+hOeZu+iusO+8jOW9k+WJjeS4jeeUn+aIkOWunuS9k+mhtemdou+8jOS5n+S4jeWHuueOsOWcqOWvvOiIquS4reOAggoKIyMgNC4g5pu/5o2i55yf5a6e5pWw5o2u55qE5pyA5bCP5q2l6aqkCgoxLiDkv53nlZnnjrDmnInnm67lvZXkuI7mlofku7blkI3vvIzlhYjmm7/mjaIgYHN0cmF0ZWd5X2luZGV4Lmpzb25g77yM5YaN5Li65q+P5Liq562W55Wl5pu/5o2iIGBieV9pZC88aWQ+L2Ag5LiL55qEIDQg5Liq5paH5Lu244CCCjIuIOaMieS4iui/sOWlkee6puabv+aNoiBgZGF0YXNldHMuanNvbmDvvJvlpoLmlLnlk4HniYzmiJbmlofmoYjvvIzlj6rkv67mlLkgYHNpdGUtY29uZmlnLmpzb25g44CCCjMuIOehruiupOaJgOacieaVsOWAvOS9v+eUqOWwj+aVsOWPo+W+hOOAgeaXpeacn+WNh+W6j+OAgUlEIOS4gOiHtO+8jOW5tuWujOaIkOS4i+aWueagoemqjOOAggo0LiDnlKggYHB5dGhvbjMgLW0gaHR0cC5zZXJ2ZXIgODAwMGAg5Zyo5LuT5bqT5qC555uu5b2V5ZCv5Yqo5pyN5Yqh77yM5qOA5p+l6aaW6aG144CB55uu5b2V44CBNCDkuKrnrZbnlaXor6bmg4XkuI7mlbDmja7pm4bor6bmg4XjgIIKNS4g6Z2Z5oCB6YOo572y5YmN5pu05pawIGBzaXRlbWFwLnhtbGDvvJvpnIDopoHlrozmlbQgU0VPIOaXtuaMieS4i+iKguaJuemHj+mihOa4suafk+ivpuaDhemhteOAggoKIyMgNS4g5pyA5bCP5qCh6aqM5riF5Y2VCgotIOaJgOaciSBKU09OIOWdh+WPr+ino+aekO+8jOe0ouW8leS4reeahOavj+S4qiBJRCDpg73mnInkuJTku4XmnInkuIDkuKrlr7nlupTliIbniYfnm67lvZXjgIIKLSBgZGFpbHlfbmF2Lmpzb25gIOaXpeacn+S4peagvOmAkuWinu+8m+WHgOWAvOOAgeaUtuebiuWSjOWbnuaSpOaXoCBgTmFOYCwgYEluZmluaXR5YCwgYG51bGxg44CCCi0g5Zub6KGo5rKh5pyJ5Lu35qC85oiW5oyB5LuT5pWw6YeP57G75a2X5q6177yb5q+P5pelIGBkcmlmdF93ZWlnaHRgIOWQiOiuoeWcqCBgWzAuOTk5OSwgMS4wMDAxXWDjgIIKLSDmr4/kuKrosIPku5Pml6XlrozmlbTnm67moIfnu4TlkIjnmoQgYHRhcmdldF93ZWlnaHRgIOWQiOiuoeS4uiAxLjDjgIIKLSBgYW5udWFsX3JldHVybnNgIOS4jiBgZGFpbHlfbmF2YCDnmoTlubTluqblpI3lkIjmlLbnm4rjgIHlubTluqbmnIDlpKflm57mkqTkuIDoh7TjgIIKLSDpobXpnaLkuI3lh7rnjrAgYE5hTmAsIGB1bmRlZmluZWRgLCBgbnVsbGDvvIzml6AgNDA0IOi1hOa6kOaIluaoquWQkeinhuWPo+a6ouWHuuOAggoKIyMgNi4g5LuO6Z2Z5oCB5Y6f5Z6L5Y2H57qn5Yiw5a6M5pW054mI55qE6Lev57q/5Zu+CgojIyMgNi4xIOWIh+aNouecn+WunuWQjuerryBBUEkKCuS/neeVmSBgZ2V0U2l0ZUNvbmZpZ2AsIGBnZXRTdHJhdGVneUluZGV4YCwgYGdldFN0cmF0ZWd5YCwgYGdldERhdGFzZXRzYCwgYGdldERhdGFzZXRgIOeahOWHveaVsOetvuWQjeS4jui/lOWbnue7k+aehO+8jOWPquaUuSBgZGF0YS1sb2FkZXIuanNg77yaCgoxLiDlnKjphY3nva7kuK3lop7liqAgQVBJIOagueWcsOWdgO+8jOS+i+WmgiBGYXN0QVBJIOeahCBgaHR0cHM6Ly9hcGkuZXhhbXBsZS5jb20vdjEvYOOAggoyLiDlsIYgYGZldGNoSnNvbigpYCDnmoTpnZnmgIHot6/lvoTmmKDlsITkuLogYC9zdHJhdGVnaWVzYCwgYC9zdHJhdGVnaWVzL3tpZH1gLCBgL3N0cmF0ZWdpZXMve2lkfS9uYXZgIOetieaOpeWPo++8jOW5tue7n+S4gOWkhOeQhumJtOadg+OAgei2heaXtuOAgemHjeivleS4jumUmeivr+OAggozLiDnrZbnlaXmlbDph4/lop7lpKflkI7vvIzmiornm67lvZXnrZvpgInjgIHmjpLluo/lkozliIbpobXov4Hnp7vliLDmnI3liqHnq6/mn6Xor6Llj4LmlbDvvJvpppbpobXnu6fnu63kvb/nlKjovbvph4/nsr7pgInmjqXlj6PjgIIKNC4g5L+d55WZ5YmN56uv5a2X5q615qCh6aqM5LiO5qC85byP5YyW5Ye95pWw77yM6YG/5YWN5ZCO56uv5byC5bi45YC855u05o6l5rGh5p+T6aG16Z2i44CCCgojIyMgNi4yIOaJuemHj+mihOa4suafkyBTRU8g6Z2Z5oCB6aG1CgrlvZPliY0gYGRldGFpbC5odG1sP2lkPTxpZD5gIOmAguWQiOmbtuaehOW7uuWOn+Wei++8jOS9huato+aWh+S+nei1liBKYXZhU2NyaXB077yM5LiN562J5ZCM5LqO5a6M5pW0IFNFTyDpobXpnaLjgILljYfnuqfml7bvvJoKCjEuIOeUqCBOb2RlLmpzIOaIliBQeXRob24g6YGN5Y6GIGBzdHJhdGVneV9pbmRleC5qc29uYO+8jOivu+WPluavj+S4qiBgbWV0YS5qc29uYO+8jOaKiuagh+mimOOAgeaRmOimgeOAgUtQSeOAgeinhOWImeOAgeW8leeUqOOAgeWuoeiuoeivtOaYjuebtOaOpeWGmeWFpSBgL3N0cmF0ZWdpZXMvPHN0cmF0ZWd5X2lkPi9pbmRleC5odG1sYOOAggoyLiDlnKjpobXpnaIgYDxoZWFkPmAg5YaF6IGU5a+55bqU55qEIGBUZWNoQXJ0aWNsZWAgSlNPTi1MROOAgeinhOiMg+mTvuaOpeS4jiBPcGVuIEdyYXBo77yb5pWw5o2u6ZuG5ZCM55CG6L6T5Ye6IGBEYXRhc2V0YCBKU09OLUxE44CCCjMuIOWbvuihqOaJgOmcgOeahOaXpeW6puW6j+WIl+WPr+S/neeVmeWIhueJh+WKoOi9ve+8jOmmluWxj+ato+aWh+S4juaguOW/g+ihqOagvOW/hemhu+WcqOaXoCBKYXZhU2NyaXB0IOaXtuWPr+ivu+OAggo0LiDlsIblhoXpg6jpk77mjqXkuI4gYHNpdGVtYXAueG1sYCDmlLnkuLrpnZnmgIHot6/lvoTvvIzlubblnKjpg6jnvbLlkI7moLjpqozniKzomavmuLLmn5PkuI4gNDA044CCCjUuIOaVsOaNruabtOaWsOaXtumHjeaWsOeUn+aIkOWPl+W9seWTjemhtemdou+8m+aXoOmcgOaUueWPmOeOsOaciSBDU1Mg5LiO5YmN56uv57uE5Lu26aqo5p6244CCCg==
+# BASIS 数据契约与替换指南
+
+本目录只提供前端原型所需的确定性虚拟数据。页面全部通过 `assets/js/data-loader.js` 读取数据；业务脚本不得自行拼接 `fetch()` 路径。
+
+## 1. 文件分工
+
+```text
+data/
+├── site-config.json
+├── datasets.json
+└── strategies/
+    ├── strategy_index.json
+    └── by_id/<strategy_id>/
+        ├── meta.json
+        ├── daily_nav.json
+        ├── rebalance_log.json
+        └── daily_holdings.json
+```
+
+- 首页与策略目录只读取 `strategy_index.json`。
+- 策略详情页按 URL 中的 `id` 并行读取对应目录下的 4 个文件。
+- 数据集目录读取 `datasets.json`，数据集详情按 `dataset_id` 取其中一条。
+- 新增策略时，索引条目与 `by_id/<strategy_id>/` 目录必须使用同一个 ID；ID 仅允许小写字母、数字与下划线。
+
+## 2. 四表字段契约
+
+### 表 1：策略主表 `meta.json`
+
+单个对象。必填字段：
+
+| 字段 | 类型 / 口径 |
+|---|---|
+| `strategy_id`, `title`, `short_source`, `abstract` | 字符串 |
+| `tags`, `characteristics` | 字符串数组 |
+| `asset_class`, `universe`, `rebalance_freq`, `benchmark_name` | 字符串 |
+| `inception_date`, `last_updated` | `YYYY-MM-DD` |
+| `status`, `featured`, `access` | 状态字符串、布尔值、`public` 或 `gated` |
+| `metrics` | 含 `reference_sharpe`, `sharpe`, `oos_sharpe`, `cagr`, `volatility`, `max_drawdown`, `calmar` |
+| `benchmark_metrics` | 含 `cagr`, `volatility`, `sharpe`, `max_drawdown`, `calmar` |
+| `annual_returns` | 数组：`year`, `strategy_return`, `benchmark_return`, `max_drawdown` |
+| `pseudo_code` | 字符串数组；只写规则，不放原始源码 |
+| `references` | 数组：`citation`, `url`；无链接时 `url` 留空 |
+| `audit_notes` | 字符串数组，写明成本、时点、局限与证伪点 |
+
+`strategy_index.json` 是表 1 的轻量子集，只保留列表、筛选与卡片所需字段，不放摘要长文本、年度数组、伪代码或审计长文。
+
+### 表 2：日度序列 `daily_nav.json`
+
+按日期升序的数组：
+
+| 字段 | 类型 / 口径 |
+|---|---|
+| `trade_date` | `YYYY-MM-DD` |
+| `daily_return`, `benchmark_daily_return` | 小数日收益，例如 `0.0021` 表示 0.21% |
+| `nav`, `benchmark_nav` | 初始为 1 的累计净值 |
+| `drawdown`, `benchmark_drawdown` | 相对历史高点的负小数或 0 |
+
+### 表 3：调仓记录 `rebalance_log.json`
+
+数组字段：`rebalance_date`, `asset_id`, `asset_name`, `prev_weight`, `target_weight`, `weight_change`。权重均为小数；同一调仓日完整目标组合的 `target_weight` 合计应为 1.0。
+
+### 表 4：持仓记录 `daily_holdings.json`
+
+数组字段：`trade_date`, `asset_id`, `asset_name`, `market`, `drift_weight`, `asset_daily_return`。同一策略、同一日期的 `drift_weight` 合计必须为 1.0，允许 `±0.0001` 浮点误差。
+
+**会计纪律：**策略四表不得引入任何价格、股数、数量、市值或现金金额字段。前端只消费资产收益率与归一化漂移权重。所有收益率、波动率、回撤与权重均存为小数，不存带 `%` 的字符串。
+
+## 3. 数据集与站点配置
+
+`datasets.json` 每条记录包含：
+
+- `dataset_id`, `name`, `markets`, `frequency`, `start_date`, `point_in_time`, `description`。
+- `schema_preview`：由 `{ "name": "field", "type": "float64" }` 形式的字段对象组成。
+- `sample_coverage`：键为覆盖维度，值为可直接展示的字符串。
+
+`site-config.json` 集中管理品牌、文案、导航、页脚、路由与特性开关。当前 `auth_ui`, `pricing_page`, `paywall_gate`, `mcp_section`, `code_tab`, `cookie_banner` 均为 `false`。
+
+- `paywall_gate=true` 且策略 `access="gated"` 时，详情页表现区启用 `.is-gated` 锁态组件；默认不包含支付流程。
+- `code_tab=true` 且 `meta.json` 提供 `code` 字段时，右栏才显示带行号的等宽代码模块；当前默认关闭且不展示原始源码。
+- `routes` 中的 `mcp`, `pricing`, `docs` 仅为未来路径登记，当前不生成实体页面，也不出现在导航中。
+
+## 4. 替换真实数据的最小步骤
+
+1. 保留现有目录与文件名，先替换 `strategy_index.json`，再为每个策略替换 `by_id/<id>/` 下的 4 个文件。
+2. 按上述契约替换 `datasets.json`；如改品牌或文案，只修改 `site-config.json`。
+3. 确认所有数值使用小数口径、日期升序、ID 一致，并完成下方校验。
+4. 用 `python3 -m http.server 8000` 在仓库根目录启动服务，检查首页、目录、4 个策略详情与数据集详情。
+5. 静态部署前更新 `sitemap.xml`；需要完整 SEO 时按下节批量预渲染详情页。
+
+## 5. 最小校验清单
+
+- 所有 JSON 均可解析，索引中的每个 ID 都有且仅有一个对应分片目录。
+- `daily_nav.json` 日期严格递增；净值、收益和回撤无 `NaN`, `Infinity`, `null`。
+- 四表没有价格或持仓数量类字段；每日 `drift_weight` 合计在 `[0.9999, 1.0001]`。
+- 每个调仓日完整目标组合的 `target_weight` 合计为 1.0。
+- `annual_returns` 与 `daily_nav` 的年度复合收益、年度最大回撤一致。
+- 页面不出现 `NaN`, `undefined`, `null`，无 404 资源或横向视口溢出。
+
+## 6. 从静态原型升级到完整版的路线图
+
+### 6.1 切换真实后端 API
+
+保留 `getSiteConfig`, `getStrategyIndex`, `getStrategy`, `getDatasets`, `getDataset` 的函数签名与返回结构，只改 `data-loader.js`：
+
+1. 在配置中增加 API 根地址，例如 FastAPI 的 `https://api.example.com/v1/`。
+2. 将 `fetchJson()` 的静态路径映射为 `/strategies`, `/strategies/{id}`, `/strategies/{id}/nav` 等接口，并统一处理鉴权、超时、重试与错误。
+3. 策略数量增大后，把目录筛选、排序和分页迁移到服务端查询参数；首页继续使用轻量精选接口。
+4. 保留前端字段校验与格式化函数，避免后端异常值直接污染页面。
+
+### 6.2 批量预渲染 SEO 静态页
+
+当前 `detail.html?id=<id>` 适合零构建原型，但正文依赖 JavaScript，不等同于完整 SEO 页面。升级时：
+
+1. 用 Node.js 或 Python 遍历 `strategy_index.json`，读取每个 `meta.json`，把标题、摘要、KPI、规则、引用、审计说明直接写入 `/strategies/<strategy_id>/index.html`。
+2. 在页面 `<head>` 内联对应的 `TechArticle` JSON-LD、规范链接与 Open Graph；数据集同理输出 `Dataset` JSON-LD。
+3. 图表所需的日度序列可保留分片加载，首屏正文与核心表格必须在无 JavaScript 时可读。
+4. 将内部链接与 `sitemap.xml` 改为静态路径，并在部署后核验爬虫渲染与 404。
+5. 数据更新时重新生成受影响页面；无需改变现有 CSS 与前端组件骨架。

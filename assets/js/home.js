@@ -1,1 +1,68 @@
-aW1wb3J0IHsgZXNjYXBlSHRtbCwgZm9ybWF0TnVtYmVyLCBmb3JtYXRQY3QsIGdldFN0cmF0ZWd5SW5kZXgsIGdldFN0cmF0ZWd5VXJsLCBzaXRlVXJsIH0gZnJvbSAiLi9kYXRhLWxvYWRlci5qcyI7CmltcG9ydCB7IHJlbmRlckxheW91dCB9IGZyb20gIi4vbGF5b3V0LmpzIjsKCmZ1bmN0aW9uIHJlbmRlckhlcm8oY29uZmlnKSB7CiAgY29uc3QgeyBoZXJvIH0gPSBjb25maWc7CiAgZG9jdW1lbnQucXVlcnlTZWxlY3RvcigiLmhlcm8gLmV5ZWJyb3ciKS50ZXh0Q29udGVudCA9IGhlcm8uZXllYnJvdzsKICBjb25zdCB0aXRsZSA9IGVzY2FwZUh0bWwoaGVyby50aXRsZSk7CiAgY29uc3QgYWNjZW50ID0gZXNjYXBlSHRtbChoZXJvLmFjY2VudCk7CiAgZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoImhlcm8tdGl0bGUiKS5pbm5lckhUTUwgPSB0aXRsZS5yZXBsYWNlKGFjY2VudCwgYDxzcGFuIGNsYXNzPSJhY2NlbnQiPiR7YWNjZW50fTwvc3Bhbj5gKTsKICBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgiaGVyby1zdW1tYXJ5IikudGV4dENvbnRlbnQgPSBoZXJvLnN1bW1hcnk7CiAgZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoImhlcm8tbm90ZSIpLnRleHRDb250ZW50ID0gaGVyby5ub3RlOwogIGNvbnN0IHByaW1hcnkgPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgiaGVyby1wcmltYXJ5Iik7CiAgcHJpbWFyeS50ZXh0Q29udGVudCA9IGhlcm8ucHJpbWFyeV9sYWJlbDsKICBwcmltYXJ5LmhyZWYgPSBzaXRlVXJsKCJzdHJhdGVnaWVzL2luZGV4Lmh0bWw/cHJlc2V0PWZlYXR1cmVkIik7CiAgY29uc3Qgc2Vjb25kYXJ5ID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoImhlcm8tc2Vjb25kYXJ5Iik7CiAgc2Vjb25kYXJ5LnRleHRDb250ZW50ID0gaGVyby5zZWNvbmRhcnlfbGFiZWw7CiAgc2Vjb25kYXJ5LmhyZWYgPSBzaXRlVXJsKCJzdHJhdGVnaWVzL2luZGV4Lmh0bWwiKTsKICBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgicXVpY2stc3RhdHMiKS5pbm5lckhUTUwgPSBoZXJvLnF1aWNrX3N0YXRzLm1hcCgoc3RhdCkgPT4gYDxhIGNsYXNzPSJxdWljay1zdGF0IiBocmVmPSIke3NpdGVVcmwoc3RhdC5wYXRoKX0iPgogICAgPHNwYW4gY2xhc3M9InF1aWNrLXN0YXQtdmFsdWUiPiR7ZXNjYXBlSHRtbChzdGF0LnZhbHVlKX08L3NwYW4+PHNwYW4gY2xhc3M9InF1aWNrLXN0YXQtbGFiZWwiPiR7ZXNjYXBlSHRtbChzdGF0LmxhYmVsKX08L3NwYW4+PHNwYW4gY2xhc3M9InF1aWNrLXN0YXQtYXJyb3ciIGFyaWEtaGlkZGVuPSJ0cnVlIj7ihpI8L3NwYW4+CiAgPC9hPmApLmpvaW4oIiIpOwogIGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCJjb3ZlcmFnZS1ncmlkIikuaW5uZXJIVE1MID0gY29uZmlnLmNvdmVyYWdlLm1hcCgoaXRlbSkgPT4gYDxkaXY+PHN0cm9uZyBjbGFzcz0iY292ZXJhZ2UtdmFsdWUiPiR7ZXNjYXBlSHRtbChpdGVtLnZhbHVlKX08L3N0cm9uZz48c3BhbiBjbGFzcz0iY292ZXJhZ2UtbGFiZWwiPiR7ZXNjYXBlSHRtbChpdGVtLmxhYmVsKX08L3NwYW4+PC9kaXY+YCkuam9pbigiIik7Cn0KCmZ1bmN0aW9uIGNhcmRNYXJrdXAoc3RyYXRlZ3kpIHsKICByZXR1cm4gYDxhIGNsYXNzPSJzdHJhdGVneS1jYXJkIiBocmVmPSIke2dldFN0cmF0ZWd5VXJsKHN0cmF0ZWd5LnN0cmF0ZWd5X2lkKX0iPgogICAgPGRpdiBjbGFzcz0iY2FyZC1raWNrZXIiPjxzcGFuPiR7ZXNjYXBlSHRtbChzdHJhdGVneS5zaG9ydF9zb3VyY2UpfTwvc3Bhbj48c3Bhbj4ke2VzY2FwZUh0bWwoc3RyYXRlZ3kuc3RyYXRlZ3lfaWQuc3BsaXQoIl8iKS5hdCgtMSkpfTwvc3Bhbj48L2Rpdj4KICAgIDxoMz4ke2VzY2FwZUh0bWwoc3RyYXRlZ3kudGl0bGUpfTwvaDM+CiAgICA8ZGl2IGNsYXNzPSJjb21wYXJlLWxpc3QiPgogICAgICA8ZGl2IGNsYXNzPSJjb21wYXJlLXJvdyI+PHNwYW4+UmVmZXJlbmNlIFNoYXJwZTwvc3Bhbj48c3Ryb25nPiR7Zm9ybWF0TnVtYmVyKHN0cmF0ZWd5Lm1ldHJpY3MucmVmZXJlbmNlX3NoYXJwZSl9PC9zdHJvbmc+PC9kaXY+CiAgICAgIDxkaXYgY2xhc3M9ImNvbXBhcmUtcm93Ij48c3Bhbj5PdXIgU2hhcnBlPC9zcGFuPjxzdHJvbmcgY2xhc3M9ImFjY2VudCI+JHtmb3JtYXROdW1iZXIoc3RyYXRlZ3kubWV0cmljcy5zaGFycGUpfTwvc3Ryb25nPjwvZGl2PgogICAgICA8ZGl2IGNsYXNzPSJjb21wYXJlLXJvdyI+PHNwYW4+UG9zdC1QdWIgLyBPT1M8L3NwYW4+PHN0cm9uZz4ke2Zvcm1hdE51bWJlcihzdHJhdGVneS5tZXRyaWNzLm9vc19zaGFycGUpfTwvc3Ryb25nPjwvZGl2PgogICAgPC9kaXY+CiAgICA8ZGl2IGNsYXNzPSJjYXJkLWZvb3RlciI+PHNwYW4+JHtlc2NhcGVIdG1sKHN0cmF0ZWd5LnJlYmFsYW5jZV9mcmVxKX08L3NwYW4+PHNwYW4+UmVhZCBzdHVkeSDihpI8L3NwYW4+PC9kaXY+CiAgPC9hPmA7Cn0KCmZ1bmN0aW9uIHJlbmRlclByZXZpZXcoc3RyYXRlZ3kpIHsKICBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgicHJldmlldy10aXRsZSIpLnRleHRDb250ZW50ID0gc3RyYXRlZ3kudGl0bGU7CiAgZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoInByZXZpZXctY2FnciIpLnRleHRDb250ZW50ID0gZm9ybWF0UGN0KHN0cmF0ZWd5Lm1ldHJpY3MuY2FnciwgeyBkaWdpdHM6IDEgfSk7CiAgZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoInByZXZpZXctdm9sIikudGV4dENvbnRlbnQgPSBmb3JtYXRQY3Qoc3RyYXRlZ3kubWV0cmljcy52b2xhdGlsaXR5LCB7IGRpZ2l0czogMSB9KTsKICBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgicHJldmlldy1kZCIpLnRleHRDb250ZW50ID0gZm9ybWF0UGN0KHN0cmF0ZWd5Lm1ldHJpY3MubWF4X2RyYXdkb3duLCB7IGRpZ2l0czogMSB9KTsKICBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgicHJldmlldy1zaGFycGUiKS50ZXh0Q29udGVudCA9IGZvcm1hdE51bWJlcihzdHJhdGVneS5tZXRyaWNzLnNoYXJwZSk7CiAgZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoInByZXZpZXctbGluayIpLmhyZWYgPSBnZXRTdHJhdGVneVVybChzdHJhdGVneS5zdHJhdGVneV9pZCk7Cn0KCmZ1bmN0aW9uIHNob3dEYXRhRXJyb3IoZXJyb3IpIHsKICBjb25zb2xlLmVycm9yKGVycm9yKTsKICBjb25zdCBzdGF0dXMgPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgiaG9tZS1zdGF0dXMiKTsKICBzdGF0dXMuaGlkZGVuID0gZmFsc2U7CiAgc3RhdHVzLnRleHRDb250ZW50ID0gIkxpdmUgbW9jayBkYXRhIGNvdWxkIG5vdCBiZSBsb2FkZWQuIEluaXRpYWwgc3RhdGljIGZpZ3VyZXMgcmVtYWluIHZpc2libGU7IHJ1biB0aGlzIHNpdGUgdGhyb3VnaCBhIGxvY2FsIEhUVFAgc2VydmVyLiI7Cn0KCmFzeW5jIGZ1bmN0aW9uIGluaXQoKSB7CiAgdHJ5IHsKICAgIGNvbnN0IGNvbmZpZyA9IGF3YWl0IHJlbmRlckxheW91dCgpOwogICAgcmVuZGVySGVybyhjb25maWcpOwogICAgY29uc3Qgc3RyYXRlZ2llcyA9IGF3YWl0IGdldFN0cmF0ZWd5SW5kZXgoKTsKICAgIGNvbnN0IGZlYXR1cmVkID0gc3RyYXRlZ2llcy5maWx0ZXIoKHN0cmF0ZWd5KSA9PiBzdHJhdGVneS5mZWF0dXJlZCkuc2xpY2UoMCwgNCk7CiAgICBpZiAoZmVhdHVyZWQubGVuZ3RoKSB7CiAgICAgIGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCJmZWF0dXJlZC1ncmlkIikuaW5uZXJIVE1MID0gZmVhdHVyZWQubWFwKGNhcmRNYXJrdXApLmpvaW4oIiIpOwogICAgICByZW5kZXJQcmV2aWV3KGZlYXR1cmVkWzBdKTsKICAgIH0KICB9IGNhdGNoIChlcnJvcikgewogICAgc2hvd0RhdGFFcnJvcihlcnJvcik7CiAgfQp9Cgppbml0KCk7Cg==
+import { escapeHtml, formatNumber, formatPct, getStrategyIndex, getStrategyUrl, siteUrl } from "./data-loader.js";
+import { renderLayout } from "./layout.js";
+
+function renderHero(config) {
+  const { hero } = config;
+  document.querySelector(".hero .eyebrow").textContent = hero.eyebrow;
+  const title = escapeHtml(hero.title);
+  const accent = escapeHtml(hero.accent);
+  document.getElementById("hero-title").innerHTML = title.replace(accent, `<span class="accent">${accent}</span>`);
+  document.getElementById("hero-summary").textContent = hero.summary;
+  document.getElementById("hero-note").textContent = hero.note;
+  const primary = document.getElementById("hero-primary");
+  primary.textContent = hero.primary_label;
+  primary.href = siteUrl("strategies/index.html?preset=featured");
+  const secondary = document.getElementById("hero-secondary");
+  secondary.textContent = hero.secondary_label;
+  secondary.href = siteUrl("strategies/index.html");
+  document.getElementById("quick-stats").innerHTML = hero.quick_stats.map((stat) => `<a class="quick-stat" href="${siteUrl(stat.path)}">
+    <span class="quick-stat-value">${escapeHtml(stat.value)}</span><span class="quick-stat-label">${escapeHtml(stat.label)}</span><span class="quick-stat-arrow" aria-hidden="true">→</span>
+  </a>`).join("");
+  document.getElementById("coverage-grid").innerHTML = config.coverage.map((item) => `<div><strong class="coverage-value">${escapeHtml(item.value)}</strong><span class="coverage-label">${escapeHtml(item.label)}</span></div>`).join("");
+}
+
+function cardMarkup(strategy) {
+  return `<a class="strategy-card" href="${getStrategyUrl(strategy.strategy_id)}">
+    <div class="card-kicker"><span>${escapeHtml(strategy.short_source)}</span><span>${escapeHtml(strategy.strategy_id.split("_").at(-1))}</span></div>
+    <h3>${escapeHtml(strategy.title)}</h3>
+    <div class="compare-list">
+      <div class="compare-row"><span>Reference Sharpe</span><strong>${formatNumber(strategy.metrics.reference_sharpe)}</strong></div>
+      <div class="compare-row"><span>Our Sharpe</span><strong class="accent">${formatNumber(strategy.metrics.sharpe)}</strong></div>
+      <div class="compare-row"><span>Post-Pub / OOS</span><strong>${formatNumber(strategy.metrics.oos_sharpe)}</strong></div>
+    </div>
+    <div class="card-footer"><span>${escapeHtml(strategy.rebalance_freq)}</span><span>Read study →</span></div>
+  </a>`;
+}
+
+function renderPreview(strategy) {
+  document.getElementById("preview-title").textContent = strategy.title;
+  document.getElementById("preview-cagr").textContent = formatPct(strategy.metrics.cagr, { digits: 1 });
+  document.getElementById("preview-vol").textContent = formatPct(strategy.metrics.volatility, { digits: 1 });
+  document.getElementById("preview-dd").textContent = formatPct(strategy.metrics.max_drawdown, { digits: 1 });
+  document.getElementById("preview-sharpe").textContent = formatNumber(strategy.metrics.sharpe);
+  document.getElementById("preview-link").href = getStrategyUrl(strategy.strategy_id);
+}
+
+function showDataError(error) {
+  console.error(error);
+  const status = document.getElementById("home-status");
+  status.hidden = false;
+  status.textContent = "Live mock data could not be loaded. Initial static figures remain visible; run this site through a local HTTP server.";
+}
+
+async function init() {
+  try {
+    const config = await renderLayout();
+    renderHero(config);
+    const strategies = await getStrategyIndex();
+    const featured = strategies.filter((strategy) => strategy.featured).slice(0, 4);
+    if (featured.length) {
+      document.getElementById("featured-grid").innerHTML = featured.map(cardMarkup).join("");
+      renderPreview(featured[0]);
+    }
+  } catch (error) {
+    showDataError(error);
+  }
+}
+
+init();

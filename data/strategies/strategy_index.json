@@ -1,1 +1,142 @@
-WwogIHsKICAgICJzdHJhdGVneV9pZCI6ICJzdHJhdF9nbG9iYWxfdHNtb21fMDEiLAogICAgInRpdGxlIjogIkNyb3NzLUFzc2V0IFRpbWUgU2VyaWVzIE1vbWVudHVtIiwKICAgICJzaG9ydF9zb3VyY2UiOiAiTW9jayBSZXNlYXJjaCDCtyAyMDE5IiwKICAgICJ0YWdzIjogWwogICAgICAiTXVsdGktQXNzZXQiLAogICAgICAiTW9tZW50dW0iLAogICAgICAiTW9udGhseSIKICAgIF0sCiAgICAiYXNzZXRfY2xhc3MiOiAiTXVsdGktQXNzZXQiLAogICAgInVuaXZlcnNlIjogIkdsb2JhbCBFcXVpdGllcywgQm9uZHMsIENvbW1vZGl0aWVzIiwKICAgICJyZWJhbGFuY2VfZnJlcSI6ICJNb250aGx5IiwKICAgICJiZW5jaG1hcmtfbmFtZSI6ICI2MC80MCBCZW5jaG1hcmsiLAogICAgImluY2VwdGlvbl9kYXRlIjogIjIwMjEtMTItMDEiLAogICAgImxhc3RfdXBkYXRlZCI6ICIyMDI2LTEyLTI5IiwKICAgICJzdGF0dXMiOiAiQWN0aXZlIiwKICAgICJmZWF0dXJlZCI6IHRydWUsCiAgICAiYWNjZXNzIjogInB1YmxpYyIsCiAgICAibWV0cmljcyI6IHsKICAgICAgInJlZmVyZW5jZV9zaGFycGUiOiAwLjg1LAogICAgICAiY2FnciI6IDAuMDY4NDM0NTIyNTkzNTgzNCwKICAgICAgInZvbGF0aWxpdHkiOiAwLjExNzk5OTk5OTk5OTk5OTk4LAogICAgICAic2hhcnBlIjogMC42MTk5OTk5OTk5OTk5OTk5LAogICAgICAibWF4X2RyYXdkb3duIjogLTAuMTgwMjM4NTQ0ODQ3MDI0ODQsCiAgICAgICJjYWxtYXIiOiAwLjM3OTY4ODYxMDE3ODYxODE2LAogICAgICAib29zX3NoYXJwZSI6IDAuNTQKICAgIH0sCiAgICAiYmVuY2htYXJrX21ldHJpY3MiOiB7CiAgICAgICJjYWdyIjogMC4wNDgzMjExMTA0Nzc0NDQzNiwKICAgICAgInZvbGF0aWxpdHkiOiAwLjEyNDk5OTk5OTk5OTk5OTk5LAogICAgICAic2hhcnBlIjogMC40Mzk5OTk5OTk5OTk5OTk5NSwKICAgICAgIm1heF9kcmF3ZG93biI6IC0wLjI2NDkwNzE2NTExMjM0MjE0LAogICAgICAiY2FsbWFyIjogMC4xODI0MDc3MTQyNTMyMjYzOAogICAgfQogIH0sCiAgewogICAgInN0cmF0ZWd5X2lkIjogInN0cmF0X2xvd3ZvbF9yb3RhdGlvbl8wMiIsCiAgICAidGl0bGUiOiAiRGVmZW5zaXZlIExvdy1Wb2xhdGlsaXR5IFJvdGF0aW9uIiwKICAgICJzaG9ydF9zb3VyY2UiOiAiTW9jayBSZXNlYXJjaCDCtyAyMDIwIiwKICAgICJ0YWdzIjogWwogICAgICAiRXF1aXRpZXMiLAogICAgICAiTG93IFZvbGF0aWxpdHkiLAogICAgICAiTW9udGhseSIKICAgIF0sCiAgICAiYXNzZXRfY2xhc3MiOiAiRXF1aXRpZXMiLAogICAgInVuaXZlcnNlIjogIlVTIGFuZCBDTiBMYXJnZS1DYXAgRXF1aXRpZXMiLAogICAgInJlYmFsYW5jZV9mcmVxIjogIk1vbnRobHkiLAogICAgImJlbmNobWFya19uYW1lIjogIkdsb2JhbCBFcXVpdHkgQmVuY2htYXJrIiwKICAgICJpbmNlcHRpb25fZGF0ZSI6ICIyMDIxLTEyLTAxIiwKICAgICJsYXN0X3VwZGF0ZWQiOiAiMjAyNi0xMi0yOSIsCiAgICAic3RhdHVzIjogIkFjdGl2ZSIsCiAgICAiZmVhdHVyZWQiOiB0cnVlLAogICAgImFjY2VzcyI6ICJwdWJsaWMiLAogICAgIm1ldHJpY3MiOiB7CiAgICAgICJyZWZlcmVuY2Vfc2hhcnBlIjogMC45MiwKICAgICAgImNhZ3IiOiAwLjA2NTYxMTQ2MTkxOTI5MDI0LAogICAgICAidm9sYXRpbGl0eSI6IDAuMDk2LAogICAgICAic2hhcnBlIjogMC43MTAwMDAwMDAwMDAwMDA5LAogICAgICAibWF4X2RyYXdkb3duIjogLTAuMTY2NjY4ODY3Mjk2MDk3NjQsCiAgICAgICJjYWxtYXIiOiAwLjM5MzY2MzU3MzY2OTg2NDcsCiAgICAgICJvb3Nfc2hhcnBlIjogMC41OAogICAgfSwKICAgICJiZW5jaG1hcmtfbWV0cmljcyI6IHsKICAgICAgImNhZ3IiOiAwLjA2Mjk4NTE0NzM5NDQ4MjkxLAogICAgICAidm9sYXRpbGl0eSI6IDAuMTUxLAogICAgICAic2hhcnBlIjogMC40Nzk5OTk5OTk5OTk5OTk3LAogICAgICAibWF4X2RyYXdkb3duIjogLTAuMjY1ODQ0NTA1NjQ5MzU4MjQsCiAgICAgICJjYWxtYXIiOiAwLjIzNjkyNDc2NjM4MDM4NDEyCiAgICB9CiAgfSwKICB7CiAgICAic3RyYXRlZ3lfaWQiOiAic3RyYXRfbWFjcm9fcmlza3Bhcml0eV8wMyIsCiAgICAidGl0bGUiOiAiTWFjcm8gRXF1aXR5LUJvbmQgUmlzayBQYXJpdHkiLAogICAgInNob3J0X3NvdXJjZSI6ICJNb2NrIFJlc2VhcmNoIMK3IDIwMjEiLAogICAgInRhZ3MiOiBbCiAgICAgICJNYWNybyIsCiAgICAgICJSaXNrIFBhcml0eSIsCiAgICAgICJXZWVrbHkiCiAgICBdLAogICAgImFzc2V0X2NsYXNzIjogIk1hY3JvIiwKICAgICJ1bml2ZXJzZSI6ICJFcXVpdHkgYW5kIFNvdmVyZWlnbiBCb25kIFJldHVybiBQcm94aWVzIiwKICAgICJyZWJhbGFuY2VfZnJlcSI6ICJXZWVrbHkiLAogICAgImJlbmNobWFya19uYW1lIjogIlN0YXRpYyA1MC81MCBCZW5jaG1hcmsiLAogICAgImluY2VwdGlvbl9kYXRlIjogIjIwMjEtMTItMDEiLAogICAgImxhc3RfdXBkYXRlZCI6ICIyMDI2LTEyLTI5IiwKICAgICJzdGF0dXMiOiAiQWN0aXZlIiwKICAgICJmZWF0dXJlZCI6IHRydWUsCiAgICAiYWNjZXNzIjogInB1YmxpYyIsCiAgICAibWV0cmljcyI6IHsKICAgICAgInJlZmVyZW5jZV9zaGFycGUiOiAwLjc3LAogICAgICAiY2FnciI6IDAuMDQzMTAxMzQxOTQxNDk3Mzk1LAogICAgICAidm9sYXRpbGl0eSI6IDAuMDc4LAogICAgICAic2hhcnBlIjogMC41OCwKICAgICAgIm1heF9kcmF3ZG93biI6IC0wLjEzMTIwOTc2Njk1OTY0MDYsCiAgICAgICJjYWxtYXIiOiAwLjMyODQ5MTg3MTc1Nzk1NDgsCiAgICAgICJvb3Nfc2hhcnBlIjogMC40OQogICAgfSwKICAgICJiZW5jaG1hcmtfbWV0cmljcyI6IHsKICAgICAgImNhZ3IiOiAwLjAzNTE4MzQ5NjI4NDI1Mjk5LAogICAgICAidm9sYXRpbGl0eSI6IDAuMTAyLAogICAgICAic2hhcnBlIjogMC4zOTAwMDAwMDAwMDAwMDAzNSwKICAgICAgIm1heF9kcmF3ZG93biI6IC0wLjE4MTE5MjYyMTgxMjAwMzU3LAogICAgICAiY2FsbWFyIjogMC4xOTQxNzczMTIxNDY2MTUwNwogICAgfQogIH0sCiAgewogICAgInN0cmF0ZWd5X2lkIjogInN0cmF0X3VzX2NuX3F1YWxpdHlfMDQiLAogICAgInRpdGxlIjogIlVTLUNOIFF1YWxpdHkgRmFjdG9yIEJsZW5kIiwKICAgICJzaG9ydF9zb3VyY2UiOiAiTW9jayBSZXNlYXJjaCDCtyAyMDIyIiwKICAgICJ0YWdzIjogWwogICAgICAiRXF1aXRpZXMiLAogICAgICAiUXVhbGl0eSIsCiAgICAgICJNb250aGx5IgogICAgXSwKICAgICJhc3NldF9jbGFzcyI6ICJFcXVpdGllcyIsCiAgICAidW5pdmVyc2UiOiAiVVMgYW5kIENOIFF1YWxpdHkgRXF1aXR5IEJhc2tldHMiLAogICAgInJlYmFsYW5jZV9mcmVxIjogIk1vbnRobHkiLAogICAgImJlbmNobWFya19uYW1lIjogIkVxdWFsLVdlaWdodCBFcXVpdHkgQmVuY2htYXJrIiwKICAgICJpbmNlcHRpb25fZGF0ZSI6ICIyMDIxLTEyLTAxIiwKICAgICJsYXN0X3VwZGF0ZWQiOiAiMjAyNi0xMi0yOSIsCiAgICAic3RhdHVzIjogIkFjdGl2ZSIsCiAgICAiZmVhdHVyZWQiOiB0cnVlLAogICAgImFjY2VzcyI6ICJwdWJsaWMiLAogICAgIm1ldHJpY3MiOiB7CiAgICAgICJyZWZlcmVuY2Vfc2hhcnBlIjogMC44OCwKICAgICAgImNhZ3IiOiAwLjA4MTU1OTQ3OTY0OTA0MTMxLAogICAgICAidm9sYXRpbGl0eSI6IDAuMTMyLAogICAgICAic2hhcnBlIjogMC42NjAwMDAwMDAwMDAwMDAxLAogICAgICAibWF4X2RyYXdkb3duIjogLTAuMjk0MjI3MjczNjQwMDg2MDUsCiAgICAgICJjYWxtYXIiOiAwLjI3NzE5ODkxMDM1MjU3NjksCiAgICAgICJvb3Nfc2hhcnBlIjogMC41MQogICAgfSwKICAgICJiZW5jaG1hcmtfbWV0cmljcyI6IHsKICAgICAgImNhZ3IiOiAwLjA1NTM0OTg3ODk2NjIwNjgsCiAgICAgICJ2b2xhdGlsaXR5IjogMC4xNTgsCiAgICAgICJzaGFycGUiOiAwLjQyMDAwMDAwMDAwMDAwMDYsCiAgICAgICJtYXhfZHJhd2Rvd24iOiAtMC40MTQ4MzI1MTMyMTA5MzI5NSwKICAgICAgImNhbG1hciI6IDAuMTMzNDI3MDUxMTY3NjY2NAogICAgfQogIH0KXQo=
+[
+  {
+    "strategy_id": "strat_global_tsmom_01",
+    "title": "Cross-Asset Time Series Momentum",
+    "short_source": "Mock Research · 2019",
+    "tags": [
+      "Multi-Asset",
+      "Momentum",
+      "Monthly"
+    ],
+    "asset_class": "Multi-Asset",
+    "universe": "Global Equities, Bonds, Commodities",
+    "rebalance_freq": "Monthly",
+    "benchmark_name": "60/40 Benchmark",
+    "inception_date": "2021-12-01",
+    "last_updated": "2026-12-29",
+    "status": "Active",
+    "featured": true,
+    "access": "public",
+    "metrics": {
+      "reference_sharpe": 0.85,
+      "cagr": 0.0684345225935834,
+      "volatility": 0.11799999999999998,
+      "sharpe": 0.6199999999999999,
+      "max_drawdown": -0.18023854484702484,
+      "calmar": 0.37968861017861816,
+      "oos_sharpe": 0.54
+    },
+    "benchmark_metrics": {
+      "cagr": 0.04832111047744436,
+      "volatility": 0.12499999999999999,
+      "sharpe": 0.43999999999999995,
+      "max_drawdown": -0.26490716511234214,
+      "calmar": 0.18240771425322638
+    }
+  },
+  {
+    "strategy_id": "strat_lowvol_rotation_02",
+    "title": "Defensive Low-Volatility Rotation",
+    "short_source": "Mock Research · 2020",
+    "tags": [
+      "Equities",
+      "Low Volatility",
+      "Monthly"
+    ],
+    "asset_class": "Equities",
+    "universe": "US and CN Large-Cap Equities",
+    "rebalance_freq": "Monthly",
+    "benchmark_name": "Global Equity Benchmark",
+    "inception_date": "2021-12-01",
+    "last_updated": "2026-12-29",
+    "status": "Active",
+    "featured": true,
+    "access": "public",
+    "metrics": {
+      "reference_sharpe": 0.92,
+      "cagr": 0.06561146191929024,
+      "volatility": 0.096,
+      "sharpe": 0.7100000000000009,
+      "max_drawdown": -0.16666886729609764,
+      "calmar": 0.3936635736698647,
+      "oos_sharpe": 0.58
+    },
+    "benchmark_metrics": {
+      "cagr": 0.06298514739448291,
+      "volatility": 0.151,
+      "sharpe": 0.4799999999999997,
+      "max_drawdown": -0.26584450564935824,
+      "calmar": 0.23692476638038412
+    }
+  },
+  {
+    "strategy_id": "strat_macro_riskparity_03",
+    "title": "Macro Equity-Bond Risk Parity",
+    "short_source": "Mock Research · 2021",
+    "tags": [
+      "Macro",
+      "Risk Parity",
+      "Weekly"
+    ],
+    "asset_class": "Macro",
+    "universe": "Equity and Sovereign Bond Return Proxies",
+    "rebalance_freq": "Weekly",
+    "benchmark_name": "Static 50/50 Benchmark",
+    "inception_date": "2021-12-01",
+    "last_updated": "2026-12-29",
+    "status": "Active",
+    "featured": true,
+    "access": "public",
+    "metrics": {
+      "reference_sharpe": 0.77,
+      "cagr": 0.043101341941497395,
+      "volatility": 0.078,
+      "sharpe": 0.58,
+      "max_drawdown": -0.1312097669596406,
+      "calmar": 0.3284918717579548,
+      "oos_sharpe": 0.49
+    },
+    "benchmark_metrics": {
+      "cagr": 0.03518349628425299,
+      "volatility": 0.102,
+      "sharpe": 0.39000000000000035,
+      "max_drawdown": -0.18119262181200357,
+      "calmar": 0.19417731214661507
+    }
+  },
+  {
+    "strategy_id": "strat_us_cn_quality_04",
+    "title": "US-CN Quality Factor Blend",
+    "short_source": "Mock Research · 2022",
+    "tags": [
+      "Equities",
+      "Quality",
+      "Monthly"
+    ],
+    "asset_class": "Equities",
+    "universe": "US and CN Quality Equity Baskets",
+    "rebalance_freq": "Monthly",
+    "benchmark_name": "Equal-Weight Equity Benchmark",
+    "inception_date": "2021-12-01",
+    "last_updated": "2026-12-29",
+    "status": "Active",
+    "featured": true,
+    "access": "public",
+    "metrics": {
+      "reference_sharpe": 0.88,
+      "cagr": 0.08155947964904131,
+      "volatility": 0.132,
+      "sharpe": 0.6600000000000001,
+      "max_drawdown": -0.29422727364008605,
+      "calmar": 0.2771989103525769,
+      "oos_sharpe": 0.51
+    },
+    "benchmark_metrics": {
+      "cagr": 0.0553498789662068,
+      "volatility": 0.158,
+      "sharpe": 0.4200000000000006,
+      "max_drawdown": -0.41483251321093295,
+      "calmar": 0.1334270511676664
+    }
+  }
+]

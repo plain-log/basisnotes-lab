@@ -1,1 +1,81 @@
-ewogICJicmFuZCI6IHsKICAgICJuYW1lIjogIkJhc2lzIiwKICAgICJ3b3JkbWFyayI6ICJCQVNJUyIsCiAgICAiZG9tYWluIjogInBsYWluLWxvZy5naXRodWIuaW8iLAogICAgInVybCI6ICJodHRwczovL3BsYWluLWxvZy5naXRodWIuaW8vYmFzaXNub3Rlcy1sYWIvIiwKICAgICJkZXNjcmlwdGlvbiI6ICJJbmRlcGVuZGVudCByZXNlYXJjaCByZXByb2R1Y3Rpb24sIHRyYW5zcGFyZW50IGRhdGEgYm91bmRhcmllcyBhbmQgcmV0dXJuLW9ubHkgc3RyYXRlZ3kgYWNjb3VudGluZy4iLAogICAgImNvbnRhY3QiOiAiYXVkaXRAYmFzaXNub3Rlcy5jb20iCiAgfSwKICAiZmVhdHVyZXMiOiB7CiAgICAiYXV0aF91aSI6IGZhbHNlLAogICAgInByaWNpbmdfcGFnZSI6IGZhbHNlLAogICAgInBheXdhbGxfZ2F0ZSI6IGZhbHNlLAogICAgIm1jcF9zZWN0aW9uIjogZmFsc2UsCiAgICAiY29kZV90YWIiOiBmYWxzZSwKICAgICJjb29raWVfYmFubmVyIjogZmFsc2UKICB9LAogICJuYXZpZ2F0aW9uIjogWwogICAgeyAibGFiZWwiOiAiU3RyYXRlZ2llcyIsICJwYXRoIjogInN0cmF0ZWdpZXMvaW5kZXguaHRtbCIsICJhY3RpdmUiOiAic3RyYXRlZ2llcyIgfSwKICAgIHsgImxhYmVsIjogIkRhdGFzZXRzIiwgInBhdGgiOiAiZGF0YXNldHMuaHRtbCIsICJhY3RpdmUiOiAiZGF0YXNldHMiIH0sCiAgICB7ICJsYWJlbCI6ICJNZXRob2RvbG9neSIsICJwYXRoIjogImluZGV4Lmh0bWwjbWV0aG9kb2xvZ3kiLCAiYWN0aXZlIjogIm1ldGhvZG9sb2d5IiB9CiAgXSwKICAicm91dGVzIjogewogICAgImhvbWUiOiAiaW5kZXguaHRtbCIsCiAgICAic3RyYXRlZ2llcyI6ICJzdHJhdGVnaWVzL2luZGV4Lmh0bWwiLAogICAgInN0cmF0ZWd5X2RldGFpbCI6ICJzdHJhdGVnaWVzL2RldGFpbC5odG1sP2lkPXtzdHJhdGVneV9pZH0iLAogICAgImRhdGFzZXRzIjogImRhdGFzZXRzLmh0bWwiLAogICAgImRhdGFzZXRfZGV0YWlsIjogImRhdGFzZXRzL2RldGFpbC5odG1sP2lkPXtkYXRhc2V0X2lkfSIsCiAgICAiYXVkaXRzIjogImF1ZGl0cy9jbmluZm8tZWRnYXItdGltZXN0YW1wcy5odG1sIiwKICAgICJicmllZnMiOiAiYnJpZWZzLzIwMjYtMTItMzAuaHRtbCIsCiAgICAibWV0aG9kb2xvZ3kiOiAiaW5kZXguaHRtbCNtZXRob2RvbG9neSIsCiAgICAibWNwIjogIm1jcC5odG1sIiwKICAgICJwcmljaW5nIjogInByaWNpbmcuaHRtbCIsCiAgICAiZG9jcyI6ICJkb2NzL2luZGV4Lmh0bWwiCiAgfSwKICAiaGVybyI6IHsKICAgICJleWVicm93IjogIlJFUFJPRFVDSUJMRSBSRVNFQVJDSCDCtyBNT0NLIFBST1RPVFlQRSIsCiAgICAidGl0bGUiOiAiUmVzZWFyY2ggY2xhaW1zLCByZWNoZWNrZWQgZnJvbSB0aGUgZGF0YSB1cC4iLAogICAgImFjY2VudCI6ICJyZWNoZWNrZWQiLAogICAgInN1bW1hcnkiOiAiUmVmZXJlbmNlIFNoYXJwZSAwLjg1LiBPdXIgcmVwcm9kdWN0aW9uIG1lYXN1cmVzIDAuNjIuIEZvdXIgZmljdGl0aW91cyBzdHJhdGVnaWVzIGV4cG9zZSBldmVyeSBhc3N1bXB0aW9uLCBjb3N0IGFuZCBkcmF3ZG93bi4iLAogICAgInByaW1hcnlfbGFiZWwiOiAiU2VlIGZlYXR1cmVkIHN0cmF0ZWdpZXMiLAogICAgInNlY29uZGFyeV9sYWJlbCI6ICJCcm93c2UgY2F0YWxvZ3VlIiwKICAgICJub3RlIjogIkFsbCBmaWd1cmVzIGFyZSBkZXRlcm1pbmlzdGljIG1vY2sgZGF0YSBmb3IgaW50ZXJmYWNlIHZhbGlkYXRpb24uIFJldHVybnMgYXJlIGRyaXZlbiBieSBub3JtYWxpemVkIGRyaWZ0IHdlaWdodHM7IG5vIGxpdmUgcGVyZm9ybWFuY2UgaXMgaW1wbGllZC4iLAogICAgInF1aWNrX3N0YXRzIjogWwogICAgICB7ICJ2YWx1ZSI6ICI0IiwgImxhYmVsIjogIm9wZW4gbW9jayBzdHJhdGVnaWVzIiwgInBhdGgiOiAic3RyYXRlZ2llcy9pbmRleC5odG1sP3ByZXNldD1mZWF0dXJlZCIgfSwKICAgICAgeyAidmFsdWUiOiAiNCIsICJsYWJlbCI6ICJyZXNlYXJjaCBkYXRhc2V0cyIsICJwYXRoIjogImRhdGFzZXRzLmh0bWwiIH0sCiAgICAgIHsgInZhbHVlIjogIjV5IiwgImxhYmVsIjogImFsaWduZWQgZGFpbHkgaGlzdG9yeSIsICJwYXRoIjogImRhdGFzZXRzLmh0bWwiIH0sCiAgICAgIHsgInZhbHVlIjogIjEwMCUiLCAibGFiZWwiOiAicmV0dXJuLW9ubHkgYWNjb3VudGluZyIsICJwYXRoIjogInN0cmF0ZWdpZXMvaW5kZXguaHRtbD9zb3J0PXNoYXJwZSZkaXI9ZGVzYyIgfQogICAgXQogIH0sCiAgImNvdmVyYWdlIjogWwogICAgeyAidmFsdWUiOiAiNCIsICJsYWJlbCI6ICJtYXJrZXRzIHJlcHJlc2VudGVkIiB9LAogICAgeyAidmFsdWUiOiAiNSIsICJsYWJlbCI6ICJ5ZWFycyBhbGlnbmVkIHBlciBzdHJhdGVneSIgfSwKICAgIHsgInZhbHVlIjogIjQiLCAibGFiZWwiOiAiYXVkaXRlZCBtb2NrIHN0dWRpZXMiIH0KICBdLAogICJmb290ZXIiOiBbCiAgICB7CiAgICAgICJ0aXRsZSI6ICJSZXNlYXJjaCIsCiAgICAgICJsaW5rcyI6IFsKICAgICAgICB7ICJsYWJlbCI6ICJTdHJhdGVneSBjYXRhbG9ndWUiLCAicGF0aCI6ICJzdHJhdGVnaWVzL2luZGV4Lmh0bWwiIH0sCiAgICAgICAgeyAibGFiZWwiOiAiUmVzZWFyY2ggZGF0YXNldHMiLCAicGF0aCI6ICJkYXRhc2V0cy5odG1sIiB9CiAgICAgIF0KICAgIH0sCiAgICB7CiAgICAgICJ0aXRsZSI6ICJEb2N1bWVudGF0aW9uIiwKICAgICAgImxpbmtzIjogWwogICAgICAgIHsgImxhYmVsIjogIk1ldGhvZG9sb2d5IiwgInBhdGgiOiAiaW5kZXguaHRtbCNtZXRob2RvbG9neSIgfSwKICAgICAgICB7ICJsYWJlbCI6ICJEYXRhIGNvbnRyYWN0IiwgImhyZWYiOiAiaHR0cHM6Ly9naXRodWIuY29tL3BsYWluLWxvZy9iYXNpc25vdGVzLWxhYi9ibG9iL21haW4vZGF0YS9SRUFETUUubWQiIH0sCiAgICAgICAgeyAibGFiZWwiOiAiU291cmNlIHJlcG9zaXRvcnkiLCAiaHJlZiI6ICJodHRwczovL2dpdGh1Yi5jb20vcGxhaW4tbG9nL2Jhc2lzbm90ZXMtbGFiIiB9CiAgICAgIF0KICAgIH0sCiAgICB7CiAgICAgICJ0aXRsZSI6ICJBYm91dCIsCiAgICAgICJsaW5rcyI6IFsKICAgICAgICB7ICJsYWJlbCI6ICJCYXNpcyBtYWluIHNpdGUiLCAiaHJlZiI6ICJodHRwczovL2Jhc2lzbm90ZXMuY29tLyIgfSwKICAgICAgICB7ICJsYWJlbCI6ICJDb250YWN0IiwgImhyZWYiOiAibWFpbHRvOmF1ZGl0QGJhc2lzbm90ZXMuY29tIiB9CiAgICAgIF0KICAgIH0KICBdLAogICJjb3B5cmlnaHQiOiAiwqkgMjAyNiBCYXNpcy4gUmVzZWFyY2ggcHJvdG90eXBlIG9ubHk7IG5vdCBpbnZlc3RtZW50IGFkdmljZS4iCn0K
+{
+  "brand": {
+    "name": "Basis",
+    "wordmark": "BASIS",
+    "domain": "plain-log.github.io",
+    "url": "https://plain-log.github.io/basisnotes-lab/",
+    "description": "Independent research reproduction, transparent data boundaries and return-only strategy accounting.",
+    "contact": "audit@basisnotes.com"
+  },
+  "features": {
+    "auth_ui": false,
+    "pricing_page": false,
+    "paywall_gate": false,
+    "mcp_section": false,
+    "code_tab": false,
+    "cookie_banner": false
+  },
+  "navigation": [
+    { "label": "Strategies", "path": "strategies/index.html", "active": "strategies" },
+    { "label": "Datasets", "path": "datasets.html", "active": "datasets" },
+    { "label": "Methodology", "path": "index.html#methodology", "active": "methodology" }
+  ],
+  "routes": {
+    "home": "index.html",
+    "strategies": "strategies/index.html",
+    "strategy_detail": "strategies/detail.html?id={strategy_id}",
+    "datasets": "datasets.html",
+    "dataset_detail": "datasets/detail.html?id={dataset_id}",
+    "audits": "audits/cninfo-edgar-timestamps.html",
+    "briefs": "briefs/2026-12-30.html",
+    "methodology": "index.html#methodology",
+    "mcp": "mcp.html",
+    "pricing": "pricing.html",
+    "docs": "docs/index.html"
+  },
+  "hero": {
+    "eyebrow": "REPRODUCIBLE RESEARCH · MOCK PROTOTYPE",
+    "title": "Research claims, rechecked from the data up.",
+    "accent": "rechecked",
+    "summary": "Reference Sharpe 0.85. Our reproduction measures 0.62. Four fictitious strategies expose every assumption, cost and drawdown.",
+    "primary_label": "See featured strategies",
+    "secondary_label": "Browse catalogue",
+    "note": "All figures are deterministic mock data for interface validation. Returns are driven by normalized drift weights; no live performance is implied.",
+    "quick_stats": [
+      { "value": "4", "label": "open mock strategies", "path": "strategies/index.html?preset=featured" },
+      { "value": "4", "label": "research datasets", "path": "datasets.html" },
+      { "value": "5y", "label": "aligned daily history", "path": "datasets.html" },
+      { "value": "100%", "label": "return-only accounting", "path": "strategies/index.html?sort=sharpe&dir=desc" }
+    ]
+  },
+  "coverage": [
+    { "value": "4", "label": "markets represented" },
+    { "value": "5", "label": "years aligned per strategy" },
+    { "value": "4", "label": "audited mock studies" }
+  ],
+  "footer": [
+    {
+      "title": "Research",
+      "links": [
+        { "label": "Strategy catalogue", "path": "strategies/index.html" },
+        { "label": "Research datasets", "path": "datasets.html" }
+      ]
+    },
+    {
+      "title": "Documentation",
+      "links": [
+        { "label": "Methodology", "path": "index.html#methodology" },
+        { "label": "Data contract", "href": "https://github.com/plain-log/basisnotes-lab/blob/main/data/README.md" },
+        { "label": "Source repository", "href": "https://github.com/plain-log/basisnotes-lab" }
+      ]
+    },
+    {
+      "title": "About",
+      "links": [
+        { "label": "Basis main site", "href": "https://basisnotes.com/" },
+        { "label": "Contact", "href": "mailto:audit@basisnotes.com" }
+      ]
+    }
+  ],
+  "copyright": "© 2026 Basis. Research prototype only; not investment advice."
+}
