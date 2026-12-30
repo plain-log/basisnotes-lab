@@ -106,37 +106,37 @@
   },
   {
     "strategy_id": "strat_us_cn_quality_04",
-    "title": "US-CN Quality Factor Blend",
-    "short_source": "Mock Research · 2022",
+    "title": "Global Multi-Asset Allocation Index · 多资产配置指数版",
+    "short_source": "Lakehouse · v1 · live",
     "tags": [
-      "Equities",
-      "Quality",
-      "Monthly"
+      "Multi-Asset",
+      "Daily Rebalance",
+      "Return-Only",
+      "Live Lakehouse"
     ],
-    "asset_class": "Equities",
-    "universe": "US and CN Quality Equity Baskets",
-    "rebalance_freq": "Monthly",
-    "benchmark_name": "Equal-Weight Equity Benchmark",
-    "inception_date": "2021-12-01",
-    "last_updated": "2026-12-29",
-    "status": "Active",
+    "asset_class": "Multi-Asset",
+    "universe": "SPX+H30269.CSI+000852.SH",
+    "rebalance_freq": "daily",
+    "benchmark_name": "None (absolute return)",
+    "inception_date": "2019-01-02",
+    "last_updated": "2026-12-30",
+    "status": "Live · Lakehouse",
     "featured": true,
     "access": "public",
     "metrics": {
-      "reference_sharpe": 0.88,
-      "cagr": 0.08155947964904131,
-      "volatility": 0.132,
-      "sharpe": 0.6600000000000001,
-      "max_drawdown": -0.29422727364008605,
-      "calmar": 0.2771989103525769,
-      "oos_sharpe": 0.51
+      "cagr": 0.16171892637275875,
+      "volatility": 0.0978373956443206,
+      "sharpe": 1.5812977550484746,
+      "max_drawdown": -0.12462272837222765,
+      "calmar": 1.2976679975239416
     },
     "benchmark_metrics": {
-      "cagr": 0.0553498789662068,
-      "volatility": 0.158,
-      "sharpe": 0.4200000000000006,
-      "max_drawdown": -0.41483251321093295,
-      "calmar": 0.1334270511676664
-    }
+      "cagr": null,
+      "volatility": null,
+      "sharpe": null,
+      "max_drawdown": null,
+      "calmar": null
+    },
+    "source_strategy_id": "asset_allocation_index"
   }
 ]

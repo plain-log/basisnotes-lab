@@ -64,34 +64,36 @@ export class StrategyChart {
     const drawdown = this.mode === "drawdown";
     const strategyKey = drawdown ? "drawdown" : "nav";
     const benchmarkKey = drawdown ? "benchmark_drawdown" : "benchmark_nav";
+    const hasBenchmark = rows.some((row) => row[benchmarkKey] != null);
     const formatter = (value) => drawdown ? formatPct(value, { digits: 1 }) : formatNumber(value, 3);
+    const datasets = [{
+      label: "Strategy",
+      data: rows.map((row) => row[strategyKey]),
+      borderColor: accent,
+      borderWidth: 1.8,
+      pointRadius: 0,
+      pointHitRadius: 8,
+      tension: 0
+    }];
+    if (hasBenchmark) {
+      datasets.push({
+        label: "Benchmark",
+        data: rows.map((row) => row[benchmarkKey]),
+        borderColor: "#94a3b8",
+        borderWidth: 1.2,
+        borderDash: [5, 4],
+        pointRadius: 0,
+        pointHitRadius: 8,
+        tension: 0
+      });
+    }
     this.canvas.hidden = false;
     this.chart = new window.Chart(this.canvas, {
       type: "line",
       plugins: [crosshair],
       data: {
         labels: rows.map((row) => row.trade_date),
-        datasets: [
-          {
-            label: "Strategy",
-            data: rows.map((row) => row[strategyKey]),
-            borderColor: accent,
-            borderWidth: 1.8,
-            pointRadius: 0,
-            pointHitRadius: 8,
-            tension: 0
-          },
-          {
-            label: "Benchmark",
-            data: rows.map((row) => row[benchmarkKey]),
-            borderColor: "#94a3b8",
-            borderWidth: 1.2,
-            borderDash: [5, 4],
-            pointRadius: 0,
-            pointHitRadius: 8,
-            tension: 0
-          }
-        ]
+        datasets
       },
       options: {
         responsive: true,

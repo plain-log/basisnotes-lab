@@ -27,11 +27,12 @@ function renderEvidence(data) {
     ["CAGR", "cagr", "pct"], ["Volatility", "volatility", "pct"], ["Sharpe", "sharpe", "number"],
     ["Max Drawdown", "max_drawdown", "pct"], ["Calmar", "calmar", "number"]
   ];
+  const cell = (value, format) => (value == null ? "—" : format(value));
   document.getElementById("metric-rows").innerHTML = metrics.map(([label, key, type]) => {
     const format = type === "pct" ? (value) => formatPct(value) : (value) => formatNumber(value);
-    return `<tr><th scope="row">${label}</th><td class="numeric">${format(meta.metrics[key])}</td><td class="numeric">${format(meta.benchmark_metrics[key])}</td></tr>`;
+    return `<tr><th scope="row">${label}</th><td class="numeric">${cell(meta.metrics[key], format)}</td><td class="numeric">${cell(meta.benchmark_metrics?.[key], format)}</td></tr>`;
   }).join("");
-  document.getElementById("annual-rows").innerHTML = meta.annual_returns.map((row) => `<tr><td>${row.year}</td><td class="numeric">${formatPct(row.strategy_return, { signed: true })}</td><td class="numeric">${formatPct(row.benchmark_return, { signed: true })}</td><td class="numeric">${formatPct(row.max_drawdown)}</td></tr>`).join("");
+  document.getElementById("annual-rows").innerHTML = meta.annual_returns.map((row) => `<tr><td>${row.year}</td><td class="numeric">${cell(row.strategy_return, (v) => formatPct(v, { signed: true }))}</td><td class="numeric">${cell(row.benchmark_return, (v) => formatPct(v, { signed: true }))}</td><td class="numeric">${formatPct(row.max_drawdown)}</td></tr>`).join("");
   const latestDate = dailyHoldings.map((row) => row.trade_date).sort().at(-1);
   const holdings = dailyHoldings.filter((row) => row.trade_date === latestDate);
   text("holdings-date", latestDate);
@@ -66,6 +67,12 @@ function applyGate(meta, config) {
 }
 
 function bindChart(data) {
+  const note = document.getElementById("chart-note");
+  if (note) {
+    note.textContent = data.meta.source === "lakehouse:strategy_lib"
+      ? "Daily observations from strategy_lib.strategy_daily_nav · Hover to inspect aligned values."
+      : "Synthetic daily observations · Benchmark dashed gray · Hover to inspect aligned values.";
+  }
   const chart = new StrategyChart(document.getElementById("strategy-chart"), data.dailyNav);
   document.querySelectorAll("[data-chart-mode]").forEach((button) => button.addEventListener("click", () => {
     document.querySelectorAll("[data-chart-mode]").forEach((item) => item.classList.toggle("is-active", item === button));

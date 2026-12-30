@@ -116,3 +116,15 @@ data/
 3. 图表所需的日度序列可保留分片加载，首屏正文与核心表格必须在无 JavaScript 时可读。
 4. 将内部链接与 `sitemap.xml` 改为静态路径，并在部署后核验爬虫渲染与 404。
 5. 数据更新时重新生成受影响页面；无需改变现有 CSS 与前端组件骨架。
+
+## 7. 真实湖仓实例（strategy_lib 四表）
+
+`?id=strat_us_cn_quality_04` 已接入本地湖仓 `strategy_lib` 四张策略表，实例为全球多资产策略 `asset_allocation_index`（多资产配置指数版，SPX+H30269.CSI+000852.SH，3 个收益 sleeve 固定 4/7、2/7、1/7 权重，日频再平衡）。其余 3 条仍为虚拟占位。
+
+- 数据源（只读）：`strategy_lib.strategy_master`、`strategy_daily_nav`、`strategy_rebalance`、`strategy_daily_holding`，元数据口径见 `agent_bridge/SCHEMA.md`。
+- 导出脚本：`scripts/export_from_lake.py`，仅做字段映射与展示指标聚合，不读取原始行情、不重算净值或收益：
+  ```bash
+  python3 scripts/export_from_lake.py --strategy-id asset_allocation_index --target-id strat_us_cn_quality_04
+  ```
+- 基准列：`benchmark_nav` / `benchmark_metrics` / `benchmark_return` 留空，前端显示 `—` 且只绘策略曲线，不编造基准。
+- 同步范围：导出脚本会同时更新 `strategy_index.json` 对应条目；首页第 4 张静态卡需与 `meta.metrics` 保持一致。

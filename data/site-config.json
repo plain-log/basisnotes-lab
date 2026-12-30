@@ -34,15 +34,15 @@
     "docs": "docs/index.html"
   },
   "hero": {
-    "eyebrow": "REPRODUCIBLE RESEARCH · MOCK PROTOTYPE",
+    "eyebrow": "REPRODUCIBLE RESEARCH · LAKEHOUSE INSTANCE + MOCK",
     "title": "Research claims, rechecked from the data up.",
     "accent": "rechecked",
-    "summary": "Reference Sharpe 0.85. Our reproduction measures 0.62. Four fictitious strategies expose every assumption, cost and drawdown.",
+    "summary": "Reference Sharpe 0.85. Our reproduction measures 0.62. Three fictitious studies and one live lakehouse strategy expose every assumption, cost and drawdown.",
     "primary_label": "See featured strategies",
     "secondary_label": "Browse catalogue",
-    "note": "All figures are deterministic mock data for interface validation. Returns are driven by normalized drift weights; no live performance is implied.",
+    "note": "One live strategy is read directly from the lakehouse strategy_lib tables; the remaining three are deterministic mock data for interface validation.",
     "quick_stats": [
-      { "value": "4", "label": "open mock strategies", "path": "strategies/index.html?preset=featured" },
+      { "value": "1+3", "label": "live lakehouse · mock strategies", "path": "strategies/index.html?preset=featured" },
       { "value": "4", "label": "research datasets", "path": "datasets.html" },
       { "value": "5y", "label": "aligned daily history", "path": "datasets.html" },
       { "value": "100%", "label": "return-only accounting", "path": "strategies/index.html?sort=sharpe&dir=desc" }
