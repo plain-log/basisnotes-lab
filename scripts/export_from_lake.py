@@ -1,7 +1,8 @@
-"""从湖仓 strategy_lib 四表只读导出策略详情页分片 JSON（零行情重算）。
+"""从湖仓 strategy_lib 四表只读批量导出策略详情页分片 JSON（零行情重算）。
 
 用法：
-  python3 scripts/export_from_lake.py --strategy-id asset_allocation_index --target-id strat_us_cn_quality_04
+  python3 scripts/export_from_lake.py                      # 导出 strategy_master 全部策略，清理映射外条目
+  python3 scripts/export_from_lake.py --strategy-id zz1000_channel --target-id strat_global_tsmom_01
 
 数据源严格限定为 strategy_lib.{strategy_master,strategy_daily_nav,
 strategy_rebalance,strategy_daily_holding}；仅做字段映射与展示指标聚合，
@@ -12,6 +13,7 @@ from __future__ import annotations
 import argparse
 import json
 import math
+import shutil
 import statistics
 import sys
 from pathlib import Path
@@ -24,6 +26,19 @@ from lake import QuantLakeClient  # noqa: E402
 
 Q = "quant_lake_ro.strategy_lib."
 
+# 湖仓 strategy_id -> 站点稳定 URL id（首条为用户指定地址，保持不变）
+TARGET_MAP = {
+    "asset_allocation_index": "strat_us_cn_quality_04",
+    "zz1000_channel": "strat_global_tsmom_01",
+    "dividend_strategy": "strat_lowvol_rotation_02",
+}
+
+TITLES = {
+    "asset_allocation_index": "Global Multi-Asset Allocation Index · 多资产配置指数版",
+    "zz1000_channel": "ZZ1000 Intraday Channel · 中证1000盘中通道",
+    "dividend_strategy": "Dividend Strategy · 红利策略",
+}
+
 
 def d(value) -> str:
     return value.isoformat() if hasattr(value, "isoformat") else str(value)
@@ -33,17 +48,20 @@ def write_json(path: Path, payload) -> None:
     path.write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + "\n")
 
 
-def main() -> None:
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--strategy-id", default="asset_allocation_index")
-    parser.add_argument("--target-id", default="strat_us_cn_quality_04")
-    args = parser.parse_args()
-    sid, target = args.strategy_id, args.target_id
+def fmt_weights(values: list[float]) -> str:
+    from fractions import Fraction
 
-    lake = QuantLakeClient(read_only=True)
-    master = lake.fetch_all(f"SELECT * FROM {Q}strategy_master WHERE strategy_id='{sid}'").to_dicts()
-    assert len(master) == 1, f"master row missing: {sid}"
-    master = master[0]
+    parts = []
+    for value in values:
+        frac = Fraction(value).limit_denominator(21)
+        parts.append(f"{frac.numerator}/{frac.denominator}" if frac.denominator > 1 else f"{frac.numerator}")
+    return " · ".join(parts)
+
+
+def export_one(lake: QuantLakeClient, sid: str, target: str) -> dict:
+    master_rows = lake.fetch_all(f"SELECT * FROM {Q}strategy_master WHERE strategy_id='{sid}'").to_dicts()
+    assert len(master_rows) == 1, f"master row missing: {sid}"
+    master = master_rows[0]
 
     nav_rows = lake.fetch_all(
         f"SELECT trade_date, daily_ret_net, nav, drawdown, turnover FROM {Q}strategy_daily_nav "
@@ -135,46 +153,55 @@ def main() -> None:
             "trade_date": latest_date,
             "asset_id": row["symbol"],
             "asset_name": f"{row['symbol']} sleeve",
-            "market": "Multi-Asset",
+            "market": master["asset_scope"],
             "drift_weight": round(float(row["weight_eod"]), 6),
             "asset_daily_return": None if row["asset_ret"] is None else round(float(row["asset_ret"]), 6),
         }
         for row in holding_rows
         if d(row["trade_date"]) == latest_date
     ]
-    assert abs(sum(h["drift_weight"] for h in holdings) - 1.0) < 1e-4
+    assert abs(sum(h["drift_weight"] for h in holdings) - 1.0) < 1e-4, sid
     for date in {r["rebalance_date"] for r in rebalance_log}:
         total = sum(r["target_weight"] for r in rebalance_log if r["rebalance_date"] == date)
-        assert abs(total - 1.0) < 1e-4, (date, total)
+        assert abs(total - 1.0) < 1e-4, (sid, date, total)
 
-    title = "Global Multi-Asset Allocation Index · 多资产配置指数版"
+    # 从四表实际观测推导目标权重与 sleeve 数量，不写死策略参数
+    first_reb_date = min(d(r["effective_date"]) for r in reb_rows)
+    initial_targets = [float(r["target_weight"]) for r in reb_rows if d(r["effective_date"]) == first_reb_date]
+    weight_text = fmt_weights(initial_targets)
+    sleeve_count = len(holdings)
+    multi_asset = "+" in master["asset_scope"]
+    asset_class = "Multi-Asset" if multi_asset else "Equities"
+    status_label = "Live · Lakehouse" if master["status"] == "live" else "Archived · Lakehouse"
+    title = TITLES[sid]
     abstract = (
-        f"Live strategy from the lakehouse strategy_lib tables ({master['strategy_name']}, "
-        f"{master['version']}). Scope: {master['asset_scope']}. Three return sleeves are held at "
-        "fixed 4/7, 2/7 and 1/7 target weights with daily rebalance; only net returns and normalized "
-        "drift weights are stored, with return-only accounting and no market-amount fields."
+        f"Strategy {sid} ({master['strategy_name']}, {master['version']}) read verbatim from the lakehouse "
+        f"strategy_lib four-table contract. Scope: {master['asset_scope']}; {sleeve_count} return sleeve(s) "
+        f"with initial target weights {weight_text} and {master['rebalance_freq']} rebalance. "
+        "Only net returns, NAV, drawdown and normalized drift weights are stored; no raw-market recomputation."
     )
+    tags = [asset_class, master["rebalance_freq"].capitalize() + " Rebalance", "Return-Only", "Live Lakehouse"]
     meta = {
         "strategy_id": sid,
         "source": "lakehouse:strategy_lib",
         "title": title,
         "short_source": f"Lakehouse · {master['version']} · {master['status']}",
         "abstract": abstract,
-        "tags": ["Multi-Asset", "Daily Rebalance", "Return-Only", "Live Lakehouse"],
-        "asset_class": "Multi-Asset",
+        "tags": tags,
+        "asset_class": asset_class,
         "universe": master["asset_scope"],
         "rebalance_freq": master["rebalance_freq"],
         "benchmark_name": "None (absolute return)",
         "inception_date": d(master["start_date"]),
         "last_updated": daily[-1]["trade_date"],
-        "status": "Live · Lakehouse",
+        "status": status_label,
         "featured": True,
         "access": "public",
         "characteristics": [
-            "Live lakehouse data",
-            "3 return sleeves",
-            "Fixed 4/7 · 2/7 · 1/7",
-            "Daily rebalance",
+            "Lakehouse strategy_lib data",
+            f"{sleeve_count} return sleeve(s)",
+            f"Initial targets {weight_text}",
+            f"{master['rebalance_freq']} rebalance",
             "Return-only accounting",
         ],
         "metrics": metrics,
@@ -182,8 +209,8 @@ def main() -> None:
         "annual_returns": annual,
         "pseudo_code": [
             "Read-only source: strategy_lib.strategy_master, strategy_daily_nav, strategy_rebalance, strategy_daily_holding.",
-            "Hold three return sleeves (永久组合指数版, 择时, 量比) at fixed target weights 4/7, 2/7 and 1/7.",
-            "On each effective_date, weight_bod equals target_weight; non-rebalance days use prior weight_eod drift.",
+            f"Master parameters: strategy_id={sid}, asset_scope={master['asset_scope']}, rebalance_freq={master['rebalance_freq']}, fee_rate_bps={master['fee_rate_bps']}.",
+            f"Initial rebalance on {first_reb_date} sets target weights {weight_text}; non-rebalance days carry prior weight_eod drift.",
             "Daily net return, NAV and drawdown are taken verbatim from strategy_daily_nav; no raw-market recomputation.",
         ],
         "references": [
@@ -195,6 +222,7 @@ def main() -> None:
             f"Fee rate = {master['fee_rate_bps']} bps in strategy_master; daily turnover is recorded in strategy_daily_nav.turnover.",
             "No benchmark series exists in the four tables; benchmark columns are intentionally left empty rather than fabricated.",
             "CAGR, volatility, Sharpe, max drawdown and Calmar are display aggregates of strategy_daily_nav only.",
+            f"Status = {master['status']}; available observations end on {daily[-1]['trade_date']} ({len(daily)} trading days).",
         ],
     }
 
@@ -205,35 +233,74 @@ def main() -> None:
     write_json(folder / "rebalance_log.json", rebalance_log)
     write_json(folder / "daily_holdings.json", holdings)
 
-    index_path = ROOT / "data" / "strategies" / "strategy_index.json"
-    index = json.loads(index_path.read_text())
-    entry = next((item for item in index if item["strategy_id"] == target), None)
-    assert entry, f"index entry missing: {target}"
-    entry.update(
-        {
-            "title": title,
-            "short_source": meta["short_source"],
-            "tags": meta["tags"],
-            "asset_class": meta["asset_class"],
-            "universe": meta["universe"],
-            "rebalance_freq": meta["rebalance_freq"],
-            "benchmark_name": meta["benchmark_name"],
-            "inception_date": meta["inception_date"],
-            "last_updated": meta["last_updated"],
-            "status": meta["status"],
-            "metrics": meta["metrics"],
-            "benchmark_metrics": meta["benchmark_metrics"],
-            "source_strategy_id": sid,
-        }
-    )
-    index_path.write_text(json.dumps(index, ensure_ascii=False, indent=2) + "\n")
-
     print(
         f"Exported {sid} -> by_id/{target}: "
         f"nav={len(daily)} ({daily[0]['trade_date']}..{daily[-1]['trade_date']}), "
         f"rebalance={len(rebalance_log)}, holdings={len(holdings)}, "
         f"sharpe={sharpe:.4f}, cagr={cagr:.4f}, max_dd={max_dd:.4f}"
     )
+    return {
+        "title": title,
+        "short_source": meta["short_source"],
+        "tags": meta["tags"],
+        "asset_class": meta["asset_class"],
+        "universe": meta["universe"],
+        "rebalance_freq": meta["rebalance_freq"],
+        "benchmark_name": meta["benchmark_name"],
+        "inception_date": meta["inception_date"],
+        "last_updated": meta["last_updated"],
+        "status": meta["status"],
+        "metrics": meta["metrics"],
+        "benchmark_metrics": meta["benchmark_metrics"],
+        "source_strategy_id": sid,
+    }
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--strategy-id", default=None)
+    parser.add_argument("--target-id", default=None)
+    args = parser.parse_args()
+
+    lake = QuantLakeClient(read_only=True)
+    master_ids = [r["strategy_id"] for r in lake.fetch_all(f"SELECT strategy_id FROM {Q}strategy_master ORDER BY strategy_id").to_dicts()]
+    if args.strategy_id:
+        assert args.strategy_id in master_ids, f"unknown strategy_id: {args.strategy_id}"
+        assert args.target_id, "--target-id required with --strategy-id"
+        pairs = [(args.strategy_id, args.target_id)]
+        full_sync = False
+    else:
+        missing = [sid for sid in master_ids if sid not in TARGET_MAP]
+        assert not missing, f"no target URL mapping for: {missing}"
+        pairs = [(sid, TARGET_MAP[sid]) for sid in master_ids]
+        full_sync = True
+
+    index_path = ROOT / "data" / "strategies" / "strategy_index.json"
+    index = json.loads(index_path.read_text())
+    by_target = {item["strategy_id"]: item for item in index}
+    updated = {}
+    for sid, target in pairs:
+        updated[target] = export_one(lake, sid, target)
+
+    if full_sync:
+        valid_targets = {target for _, target in pairs}
+        for target in list(by_target):
+            if target not in valid_targets:
+                del by_target[target]
+                shutil.rmtree(ROOT / "data" / "strategies" / "by_id" / target, ignore_errors=True)
+                print(f"Removed obsolete mock shard: {target}")
+        for target, patch in updated.items():
+            entry = by_target.get(target)
+            if entry is None:
+                raise AssertionError(f"index entry missing: {target}")
+            entry.update(patch)
+        index = [by_target[target] for target in sorted(by_target, key=lambda x: -by_target[x]["metrics"]["sharpe"])]
+    else:
+        for target, patch in updated.items():
+            by_target[target].update(patch)
+
+    index_path.write_text(json.dumps(index, ensure_ascii=False, indent=2) + "\n")
+    print(f"Index synced: {len(index)} strategies")
 
 
 if __name__ == "__main__":

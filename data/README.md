@@ -119,12 +119,21 @@ data/
 
 ## 7. 真实湖仓实例（strategy_lib 四表）
 
-`?id=strat_us_cn_quality_04` 已接入本地湖仓 `strategy_lib` 四张策略表，实例为全球多资产策略 `asset_allocation_index`（多资产配置指数版，SPX+H30269.CSI+000852.SH，3 个收益 sleeve 固定 4/7、2/7、1/7 权重，日频再平衡）。其余 3 条仍为虚拟占位。
+全站 3 条策略均已接入本地湖仓 `strategy_lib` 四张策略表，虚拟占位已全部移除。稳定 URL 映射：
+
+| 站点 URL id | 湖仓 strategy_id | 策略名 | 状态 | 日度记录 |
+|---|---|---|---|---|
+| `strat_global_tsmom_01` | `zz1000_channel` | 中证1000盘中通道 | live | 1,940（2019-01-02 ~ 2026-12-30） |
+| `strat_us_cn_quality_04` | `asset_allocation_index` | 多资产配置指数版 | live | 2,077（2019-01-02 ~ 2026-12-30） |
+| `strat_lowvol_rotation_02` | `dividend_strategy` | 红利策略 | archived | 1,677（2019-02-01 ~ 2025-12-31） |
 
 - 数据源（只读）：`strategy_lib.strategy_master`、`strategy_daily_nav`、`strategy_rebalance`、`strategy_daily_holding`，元数据口径见 `agent_bridge/SCHEMA.md`。
 - 导出脚本：`scripts/export_from_lake.py`，仅做字段映射与展示指标聚合，不读取原始行情、不重算净值或收益：
   ```bash
-  python3 scripts/export_from_lake.py --strategy-id asset_allocation_index --target-id strat_us_cn_quality_04
+  # 全量同步（按 strategy_master 导出并清理映射外分片）
+  python3 scripts/export_from_lake.py
+  # 单条导出
+  python3 scripts/export_from_lake.py --strategy-id zz1000_channel --target-id strat_global_tsmom_01
   ```
 - 基准列：`benchmark_nav` / `benchmark_metrics` / `benchmark_return` 留空，前端显示 `—` 且只绘策略曲线，不编造基准。
-- 同步范围：导出脚本会同时更新 `strategy_index.json` 对应条目；首页第 4 张静态卡需与 `meta.metrics` 保持一致。
+- 同步范围：导出脚本会同步 `strategy_index.json`；新增湖仓策略时需在脚本 `TARGET_MAP` 与 `TITLES` 登记映射，并同步首页静态卡片与文案。

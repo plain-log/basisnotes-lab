@@ -34,24 +34,24 @@
     "docs": "docs/index.html"
   },
   "hero": {
-    "eyebrow": "REPRODUCIBLE RESEARCH · LAKEHOUSE INSTANCE + MOCK",
+    "eyebrow": "REPRODUCIBLE RESEARCH · LAKEHOUSE STRATEGY LIB",
     "title": "Research claims, rechecked from the data up.",
     "accent": "rechecked",
-    "summary": "Reference Sharpe 0.85. Our reproduction measures 0.62. Three fictitious studies and one live lakehouse strategy expose every assumption, cost and drawdown.",
+    "summary": "Three live strategies from the lakehouse strategy_lib four-table contract. Net returns, NAV, drawdowns and normalized drift weights are read verbatim — no raw-market recomputation.",
     "primary_label": "See featured strategies",
     "secondary_label": "Browse catalogue",
-    "note": "One live strategy is read directly from the lakehouse strategy_lib tables; the remaining three are deterministic mock data for interface validation.",
+    "note": "All three strategies are read directly from the lakehouse strategy_lib tables; benchmark columns are intentionally blank because the four tables contain no benchmark series.",
     "quick_stats": [
-      { "value": "1+3", "label": "live lakehouse · mock strategies", "path": "strategies/index.html?preset=featured" },
+      { "value": "3", "label": "lakehouse strategies", "path": "strategies/index.html?preset=featured" },
       { "value": "4", "label": "research datasets", "path": "datasets.html" },
-      { "value": "5y", "label": "aligned daily history", "path": "datasets.html" },
+      { "value": "8y", "label": "daily history since 2019", "path": "datasets.html" },
       { "value": "100%", "label": "return-only accounting", "path": "strategies/index.html?sort=sharpe&dir=desc" }
     ]
   },
   "coverage": [
-    { "value": "4", "label": "markets represented" },
-    { "value": "5", "label": "years aligned per strategy" },
-    { "value": "4", "label": "audited mock studies" }
+    { "value": "3", "label": "lakehouse strategies" },
+    { "value": "8", "label": "years since 2019" },
+    { "value": "4", "label": "strategy_lib tables" }
   ],
   "footer": [
     {

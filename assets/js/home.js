@@ -22,18 +22,14 @@ function renderHero(config) {
 }
 
 function cardMarkup(strategy) {
-  const live = strategy.metrics.reference_sharpe == null;
-  const rows = live
-    ? `<div class="compare-row"><span>CAGR</span><strong>${formatPct(strategy.metrics.cagr, { digits: 1 })}</strong></div>
-       <div class="compare-row"><span>Sharpe</span><strong class="accent">${formatNumber(strategy.metrics.sharpe)}</strong></div>
-       <div class="compare-row"><span>Max Drawdown</span><strong>${formatPct(strategy.metrics.max_drawdown, { digits: 1 })}</strong></div>`
-    : `<div class="compare-row"><span>Reference Sharpe</span><strong>${formatNumber(strategy.metrics.reference_sharpe)}</strong></div>
-       <div class="compare-row"><span>Our Sharpe</span><strong class="accent">${formatNumber(strategy.metrics.sharpe)}</strong></div>
-       <div class="compare-row"><span>Post-Pub / OOS</span><strong>${formatNumber(strategy.metrics.oos_sharpe)}</strong></div>`;
   return `<a class="strategy-card" href="${getStrategyUrl(strategy.strategy_id)}">
     <div class="card-kicker"><span>${escapeHtml(strategy.short_source)}</span><span>${escapeHtml(strategy.strategy_id.split("_").at(-1))}</span></div>
     <h3>${escapeHtml(strategy.title)}</h3>
-    <div class="compare-list">${rows}</div>
+    <div class="compare-list">
+      <div class="compare-row"><span>CAGR</span><strong>${formatPct(strategy.metrics.cagr, { digits: 1 })}</strong></div>
+      <div class="compare-row"><span>Sharpe</span><strong class="accent">${formatNumber(strategy.metrics.sharpe)}</strong></div>
+      <div class="compare-row"><span>Max Drawdown</span><strong>${formatPct(strategy.metrics.max_drawdown, { digits: 1 })}</strong></div>
+    </div>
     <div class="card-footer"><span>${escapeHtml(strategy.rebalance_freq)}</span><span>Read study →</span></div>
   </a>`;
 }
@@ -51,7 +47,7 @@ function showDataError(error) {
   console.error(error);
   const status = document.getElementById("home-status");
   status.hidden = false;
-  status.textContent = "Live mock data could not be loaded. Initial static figures remain visible; run this site through a local HTTP server.";
+  status.textContent = "Strategy data could not be loaded. Initial static figures remain visible; run this site through a local HTTP server.";
 }
 
 async function init() {
