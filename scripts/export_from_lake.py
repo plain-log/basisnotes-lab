@@ -35,7 +35,7 @@ TARGET_MAP = {
 
 TITLES = {
     "asset_allocation_index": "Global Multi-Asset Allocation Index · 多资产配置指数版",
-    "zz1000_channel": "ZZ1000 Intraday Channel · 中证1000盘中通道",
+    "zz1000_channel": "Timing Strategy · 择时策略",
     "dividend_strategy": "Dividend Strategy · 红利策略",
 }
 

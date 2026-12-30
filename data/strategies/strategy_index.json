@@ -1,7 +1,7 @@
 [
   {
     "strategy_id": "strat_global_tsmom_01",
-    "title": "ZZ1000 Intraday Channel · 中证1000盘中通道",
+    "title": "Timing Strategy · 择时策略",
     "short_source": "Lakehouse · v1 · live",
     "tags": [
       "Equities",

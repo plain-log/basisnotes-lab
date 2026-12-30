@@ -123,7 +123,7 @@ data/
 
 | 站点 URL id | 湖仓 strategy_id | 策略名 | 状态 | 日度记录 |
 |---|---|---|---|---|
-| `strat_global_tsmom_01` | `zz1000_channel` | 中证1000盘中通道 | live | 1,940（2019-01-02 ~ 2026-12-30） |
+| `strat_global_tsmom_01` | `zz1000_channel` | 择时策略 | live | 1,940（2019-01-02 ~ 2026-12-30） |
 | `strat_us_cn_quality_04` | `asset_allocation_index` | 多资产配置指数版 | live | 2,077（2019-01-02 ~ 2026-12-30） |
 | `strat_lowvol_rotation_02` | `dividend_strategy` | 红利策略 | archived | 1,677（2019-02-01 ~ 2025-12-31） |
 
